@@ -8,10 +8,10 @@ const Comparison: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-6">
-            Why The Local Growth Engine Wins Every Time
+            One Team vs. Piecing It Together
           </h2>
           <p className="text-xl text-gray-600">
-            Stop paying for fragments of a solution.
+            Same budget. Very different result.
           </p>
         </div>
 
@@ -19,17 +19,17 @@ const Comparison: React.FC = () => {
           {/* Piecemeal Approach */}
           <div className="bg-gray-50 p-8 rounded-3xl border border-gray-200">
             <h3 className="text-2xl font-bold text-gray-800 mb-8 border-b border-gray-200 pb-4">
-              The Piecemeal Approach
+              Piecing It Together
             </h3>
             <ul className="space-y-4">
               {[
-                "Separate video agency (content only)",
-                "Different ad manager (disconnected)",
-                "Separate automation tool (you set up)",
-                "You coordinate everything",
-                "Gaps where leads fall through",
-                "Agencies blame each other",
-                "Unpredictable results"
+                "A video company that hands you footage and leaves",
+                "An ads person sending clicks to a generic page",
+                "Software you have to set up yourself",
+                "You manage all of them",
+                "Leads slip through the gaps between them",
+                "Nobody answers for the result",
+                "Good months and bad months"
               ].map((item, i) => (
                 <li key={i} className="flex items-start text-gray-600">
                   <X className="w-5 h-5 text-red-500 mr-3 mt-0.5 flex-shrink-0" />
@@ -38,8 +38,8 @@ const Comparison: React.FC = () => {
               ))}
             </ul>
             <div className="mt-8 pt-6 border-t border-gray-200 text-center font-bold text-gray-500">
-              Result: Expensive, exhausting, inconsistent
-              <span className="block mt-2 text-sm text-red-500/80 font-normal">Typical cost: $5,500+/mo across 3 vendors with no accountability</span>
+              Result: Expensive, tiring, unpredictable
+              <span className="block mt-2 text-sm text-red-500/80 font-normal">Typical cost: $5,500+/mo across 3 vendors and nobody accountable</span>
             </div>
           </div>
 
@@ -49,18 +49,18 @@ const Comparison: React.FC = () => {
              <div className="absolute top-0 right-0 -mr-16 -mt-16 w-32 h-32 bg-brand-purple blur-3xl opacity-20"></div>
 
             <h3 className="text-2xl font-bold text-white mb-8 border-b border-white/20 pb-4 flex flex-col-reverse items-start gap-3 sm:flex-row sm:items-center sm:justify-between">
-              The Local Growth Engine Approach
+              The Local Growth Engine™
               <span className="text-xs bg-brand-purple px-2 py-1 rounded text-white whitespace-nowrap">RECOMMENDED</span>
             </h3>
             <ul className="space-y-4">
               {[
-                "One integrated system",
-                "All stages designed to work together",
-                "We own the entire pipeline",
-                "Nothing falls through cracks",
-                "Clear accountability (it's all us)",
-                "Compounding improvements",
-                "Predictable, scalable growth"
+                "One team does the video, the ads and the follow-up",
+                "Built to work together from day one",
+                "Every enquiry gets a reply within minutes",
+                "You see leads, bookings and cost every month",
+                "One number to call when something's off",
+                "Gets better each month it runs",
+                "A calendar you can plan around"
               ].map((item, i) => (
                 <li key={i} className="flex items-start">
                   <Check className="w-5 h-5 text-brand-purpleLight mr-3 mt-0.5 flex-shrink-0" />
@@ -69,8 +69,8 @@ const Comparison: React.FC = () => {
               ))}
             </ul>
             <div className="mt-8 pt-6 border-t border-white/20 text-center font-bold text-brand-purpleLight">
-              Result: Efficient, systematic, inevitable
-              <span className="block mt-2 text-sm font-normal">One investment. One team. Full pipeline ownership.</span>
+              Result: Steady, measurable, yours
+              <span className="block mt-2 text-sm font-normal">One investment. One team. One result.</span>
             </div>
           </div>
         </div>

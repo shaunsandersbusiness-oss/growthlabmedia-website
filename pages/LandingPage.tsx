@@ -46,8 +46,8 @@ const StickyCTA = () => {
       className="fixed bottom-0 left-0 right-0 bg-brand-black/90 backdrop-blur-md border-t border-white/10 p-4 z-50 md:hidden flex justify-between items-center"
     >
       <div className="text-xs text-white">
-        <div className="font-bold">Growth Audit</div>
-        <div className="text-brand-purple">Only 5 Spots/Quarter</div>
+        <div className="font-bold">Free Growth Audit</div>
+        <div className="text-brand-purpleLight">45 minutes, no obligation</div>
       </div>
       <Link
         to="/book"

@@ -11,15 +11,15 @@ const TeamFounder: React.FC = () => {
         <div className="mb-24">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-4">One Team. Every Stage Covered.</h2>
-            <p className="text-brand-silver">Unlike agencies that outsource, our integrated team owns your entire funnel.</p>
+            <p className="text-brand-silver">We don't outsource. The same team films you, runs your ads and builds your follow-up.</p>
           </div>
           
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {[
-              { title: "Brand Strategy", icon: <PenTool className="w-8 h-8" />, desc: "Positioning & Messaging" },
-              { title: "Video Production", icon: <Camera className="w-8 h-8" />, desc: "Professional Content" },
+              { title: "Brand Strategy", icon: <PenTool className="w-8 h-8" />, desc: "What you say and who you say it to" },
+              { title: "Video Production", icon: <Camera className="w-8 h-8" />, desc: "Filmed at your business" },
               { title: "Paid Media", icon: <Monitor className="w-8 h-8" />, desc: "Meta & Google Ads" },
-              { title: "Automation", icon: <Settings className="w-8 h-8" />, desc: "CRM & Systems" }
+              { title: "Automation", icon: <Settings className="w-8 h-8" />, desc: "Follow-up & booking" }
             ].map((skill, i) => (
               <div key={i} className="bg-white/5 p-6 rounded-xl border border-white/10 text-center hover:bg-white/10 transition-colors">
                 <div className="text-brand-purple mb-4 flex justify-center">{skill.icon}</div>
@@ -50,7 +50,7 @@ const TeamFounder: React.FC = () => {
             <h2 className="text-3xl md:text-4xl font-bold">Built by Someone Who Understands <span className="text-brand-purple">Complete Systems</span></h2>
             
             <p className="text-gray-300 leading-relaxed">
-              Most local businesses I meet are stuck in one of three places: they don't know where to start, they've tried things that didn't work, or they're juggling multiple vendors and still not seeing results.
+              Most owners I meet are in one of three places: running on referrals and hoping, paying for leads that go nowhere, or juggling vendors and still not seeing results.
             </p>
 
             <p className="text-gray-300 leading-relaxed">
@@ -58,15 +58,15 @@ const TeamFounder: React.FC = () => {
             </p>
             
             <p className="text-gray-300 leading-relaxed">
-              One system that handles content, ads, and lead generation. One team that owns the outcome. One goal: 10-20 qualified appointments monthly from people who already trust you before they call.
+              One team that films you, runs your ads and follows up with every lead. One goal: 10-20 qualified appointments a month from people who already trust you before they call.
             </p>
 
             <p className="text-gray-300 leading-relaxed">
-              Based in NYC. Serving New Jersey and New York. Every system is built for this market.
+              Based in Staten Island. We work with contractors and dental practices across New Jersey and New York City, and every system is built for this market.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-6 border-t border-white/10">
-              <span className="bg-white/10 px-4 py-2 rounded-full text-sm">NYC Based</span>
+              <span className="bg-white/10 px-4 py-2 rounded-full text-sm">Staten Island Based</span>
               <span className="bg-white/10 px-4 py-2 rounded-full text-sm">GoHighLevel Certified</span>
             </div>
 

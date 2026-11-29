@@ -12,7 +12,8 @@ export const SITE = {
   base: { city: 'Staten Island', region: 'NY', country: 'US' },
   system: 'Local Growth Engine™',
   summary:
-    'Growth Lab Media is a marketing agency based in Staten Island, New York, that builds complete lead-generation systems for local service businesses in North and Central New Jersey, Staten Island, Brooklyn and Manhattan. Its Local Growth Engine™ combines video production, paid ads, lead capture, follow-up automation and reporting under one team, built over a 90-day implementation.',
+    'Growth Lab Media is a marketing agency based in Staten Island, New York, that fills the calendar for contractors, home service companies and dental practices in North and Central New Jersey, Staten Island, Brooklyn and Manhattan. Its Local Growth Engine™ combines video production, paid ads, lead capture, follow-up automation and reporting under one team, built over a 90-day implementation.',
+  audience: 'Contractors and home service companies (general contracting, remodeling, roofing, HVAC, plumbing, electrical, landscaping) and dental practices, doing about $250K or more in annual revenue',
   // Service area: North and Central New Jersey counties, plus three New York City boroughs.
   areas: [
     'Bergen County, NJ', 'Hudson County, NJ', 'Essex County, NJ', 'Passaic County, NJ', 'Morris County, NJ', 'Union County, NJ', 'Sussex County, NJ', 'Warren County, NJ',
@@ -23,9 +24,9 @@ export const SITE = {
 };
 
 export const HOME = {
-  title: 'Growth Lab Media | Local Business Marketing Agency, NJ & NYC',
+  title: 'Growth Lab Media | Marketing for Contractors & Dentists, NJ & NYC',
   description:
-    'One team for video, ads, lead capture and follow-up. We build lead-generation systems for local service businesses in New Jersey and New York City.',
+    'Video, ads and follow-up from one team. Growth Lab Media fills the calendar for contractors and dental practices in New Jersey and New York City.',
 };
 export const BOOK = {
   title: 'Book a Free Local Growth Audit | Growth Lab Media',
@@ -34,11 +35,13 @@ export const BOOK = {
 };
 
 export const HOME_FAQS = [
-  { q: 'How is this different from hiring multiple agencies?', a: "Instead of managing 3 different vendors (video, ads, automation) who don't talk to each other, you get one integrated team. We align every stage of the funnel so your messaging, targeting, and follow-up work in perfect harmony." },
-  { q: "What does '90-day implementation' mean exactly?", a: "It takes about 90 days to build, launch, and optimize a complete system. Month 1 is strategy and build. Month 2 is launch and data gathering. Month 3 is optimization and scaling. We don't do quick fixes; we build engines." },
-  { q: 'Why only 5 clients per quarter?', a: 'Building a local growth engine requires deep attention. We write the copy, shoot the video, build the CRM, and manage the ads. To maintain our quality standards and results, we strictly limit our intake.' },
-  { q: 'Do I need to provide the content?', a: 'No. Our video production team handles the creative. We just need your expertise for a shoot day, and we handle the editing, scripting, and distribution.' },
-  { q: 'What happens after the 90-day implementation?', a: "Most clients stay on as long-term growth partners. We switch from 'build mode' to 'scale mode', continuously optimizing ads and expanding into new territories." },
-  { q: 'How much does the Local Growth Engine cost?', a: 'Pricing depends on your market, competition, and growth goals. Every system is custom-scoped during your Growth Audit. What we can tell you: most clients replace $5,500+/mo in fragmented vendor spend with one integrated investment — and see measurably better results.' },
-  { q: 'Do you work with businesses outside NJ and NYC?', a: "Right now, we're focused exclusively on the NJ and NYC metro area: North and Central New Jersey, Staten Island, Brooklyn and Manhattan. This hyper-local focus is what makes the system work. We know your market, your competitors, and your customers." },
+  { q: 'Do you only work with contractors and dental practices?', a: "They are who we know best and who the system is built around: general contractors, remodelers, roofers, HVAC, plumbing, electrical and landscaping companies, and dental practices. If you run another kind of local service business in our area, book an audit and we'll tell you honestly whether we're the right fit." },
+  { q: 'How soon will I see leads?', a: 'Plan on 90 days for the full system. Month 1 is strategy, filming and build. Month 2 the ads go live and we gather data. Month 3 we tune what is working and scale it. One client had 15 qualified prospects within two weeks, but we would rather you plan on the full 90 days.' },
+  { q: 'How is this different from hiring an agency, an ads person or a lead service?', a: "Most of those do one piece: the video, or the ads, or the software. We do all of it as one team, so the video matches the ad, the ad matches the page, and every enquiry gets a reply. The leads come from your own ads and go into your own system. They are never shared with another business." },
+  { q: 'Do I have to create content or be on camera?', a: 'We handle the scripting, filming and editing. We need you and your team for a shoot day at your business, and we make it easy even if you have never been on camera.' },
+  { q: 'What happens to a lead after they enquire?', a: 'They get a text and an email back within minutes, day or night, with a way to book. Your office or front desk sees one list of who to call, and nothing sits in an inbox while you are on a job or with a patient.' },
+  { q: 'How much does it cost?', a: 'Pricing depends on your market, competition, and growth goals. Every system is custom-scoped during your Growth Audit. What we can tell you: most clients replace $5,500+/mo in fragmented vendor spend with one integrated investment — and see measurably better results.' },
+  { q: 'Why only five new clients per quarter?', a: 'Because we do the work ourselves. We write the copy, shoot the video, build the follow-up and manage the ads. Limiting intake is how we keep the quality up.' },
+  { q: 'What happens after the first 90 days?', a: "Most clients stay on. We move from building to running: tuning the ads, refreshing the video and adding new services or towns as you grow." },
+  { q: 'Do you work with businesses outside NJ and NYC?', a: "Not right now. We work in North and Central New Jersey, Staten Island, Brooklyn and Manhattan. Staying local is part of why it works: we know this market and we film at your business." },
 ];

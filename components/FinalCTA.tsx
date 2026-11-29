@@ -7,11 +7,11 @@ const FinalCTA: React.FC = () => {
     <section className="py-16 md:py-24 bg-gradient-to-br from-brand-black to-[#2e1065] text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-4xl md:text-5xl font-bold mb-6">
-          Your Competitors Are Building Systems. Are You?
+          Ready for a Calendar You Can Plan Around?
         </h2>
         <p className="text-xl text-brand-silver mb-12 max-w-2xl mx-auto">
-          We take on 5 new businesses per quarter. If you're seeing this page, there may still be a spot open.
-        </p>
+          We take on five new businesses per quarter. It starts with a free 45-minute look at your marketing.
+          </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
           {/* Option 1: Quick Question */}

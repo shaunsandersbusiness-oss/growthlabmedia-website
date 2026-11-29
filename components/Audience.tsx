@@ -8,9 +8,9 @@ const Audience: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Built for Service Business Owners Ready for Systematic Growth
+            Built for Contractors and Dental Practices
           </h2>
-          <p className="text-brand-silver">We are selective because full systems require partnership.</p>
+          <p className="text-brand-silver">We take on five new businesses a quarter, so fit matters.</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -24,12 +24,12 @@ const Audience: React.FC = () => {
             </h3>
             <ul className="space-y-4">
               {[
-                "Tired of scattered marketing efforts and agency-hopping",
-                "Want a predictable pipeline — not seasonal guessing games",
-                "You're a local service business that serves your community (Contractors, HVAC, Roofing, Plumbing, Electrical, Landscaping, Home Services, Real Estate, Medical/Dental Practices, Law Firms, Auto Services, Salons, Gyms, and more)",
-                "Located in North or Central New Jersey, Staten Island, Brooklyn, or Manhattan (Bergen, Hudson, Essex, Passaic, Morris, Union, Middlesex, Monmouth, Somerset and nearby counties)",
-                "Doing $250K+ in annual revenue (or at least $20K/month)",
-                "Ready to commit to 90 days — systems need time to compound"
+                "You run a contracting or home service company (remodeling, roofing, HVAC, plumbing, electrical, landscaping) or a dental practice",
+                "You want a calendar you can plan around, not feast-or-famine months",
+                "You're in North or Central New Jersey, Staten Island, Brooklyn or Manhattan",
+                "You're doing $250K+ a year (or at least $20K a month)",
+                "You can take on more jobs or more patients right now",
+                "You can commit to 90 days. It takes that long to build properly"
               ].map((item, i) => (
                 <li key={i} className="flex items-start text-gray-300">
                   <CheckCircle className="w-5 h-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
@@ -49,11 +49,11 @@ const Audience: React.FC = () => {
             </h3>
             <ul className="space-y-4">
               {[
-                "Looking for quick-fix lead gen without building a real brand",
-                "Not ready to invest in a complete growth system",
-                "Prefer to manage every vendor and creative decision yourself",
-                "Expecting results without giving the system 90 days to compound",
-                "Just want social media posting with no strategy behind it"
+                "You want leads next week without building anything behind them",
+                "You only want someone to post on social media",
+                "You'd rather manage each vendor and every creative decision yourself",
+                "You can't give it 90 days",
+                "You're already at capacity and can't take on more work"
               ].map((item, i) => (
                 <li key={i} className="flex items-start text-gray-400">
                   <XCircle className="w-5 h-5 text-red-500 mr-3 mt-0.5 flex-shrink-0" />
@@ -69,7 +69,7 @@ const Audience: React.FC = () => {
             to="/book"
             className="inline-flex items-center justify-center px-8 py-4 bg-white text-brand-black hover:bg-gray-200 rounded-lg font-bold text-lg transition-all"
           >
-            See How This Works for Your Trade
+            See How This Works for Your Business
           </Link>
         </div>
       </div>

@@ -28,5 +28,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/dental-and-medical-practice-marketing",
+      "destination": "/dental-practice-marketing",
+      "permanent": true
+    }
   ]
 }

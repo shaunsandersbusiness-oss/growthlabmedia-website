@@ -6,12 +6,13 @@ import { Link } from 'react-router-dom';
 const Hero: React.FC = () => {
   const locations = [
     { county: "Bergen County", towns: "Saddle River • Ridgewood • Paramus" },
-    { county: "Morris County", towns: "Short Hills • Summit • Montclair" },
+    { county: "Essex County", towns: "Short Hills • Montclair • Livingston" },
+    { county: "Union County", towns: "Summit" },
     { county: "Passaic County", towns: "Wayne • Clifton" },
-    { county: "Essex County", towns: "West Orange • Livingston" },
     { county: "Monmouth County", towns: "Manalapan • Marlboro • Freehold" },
-    { county: "Staten Island", towns: "All Boroughs" },
+    { county: "Staten Island", towns: "Home base" },
     { county: "Brooklyn", towns: "Bay Ridge • Bensonhurst • Dyker Heights" },
+    { county: "Manhattan", towns: "New York City" },
   ];
 
   return (
@@ -51,21 +52,20 @@ const Hero: React.FC = () => {
             <div className="inline-flex items-center space-x-2 border border-brand-silver/30 rounded-full px-4 py-1.5 bg-white/5 backdrop-blur-sm">
               <span className="w-2 h-2 rounded-full bg-brand-purple animate-ping"></span>
               <span className="text-brand-silver text-xs md:text-sm font-medium tracking-wide">
-                Everything You Need in One System.
+                For contractors and dental practices in NJ & NYC
               </span>
             </div>
 
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.1] tracking-tight text-white">
-              The <span className="text-brand-purple">Local Growth</span> Engine™
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight text-white">
+              Booked estimates. New patients. <span className="text-brand-purple block">Every month.</span>
             </h1>
 
             <p className="text-xl md:text-2xl text-brand-silver font-light leading-relaxed max-w-2xl">
-              From <span className="text-white font-medium">Invisible</span> to <span className="text-white font-medium">Inevitable</span>. 
-              We build complete lead-generation systems for local service businesses in New Jersey and New York City.
+              We build and run the marketing for <span className="text-white font-medium">contractors</span> and <span className="text-white font-medium">dental practices</span> in New Jersey and New York City: the video, the ads, and the follow-up that turns an enquiry into a booked appointment.
             </p>
 
             <p className="text-base md:text-lg text-gray-400 max-w-xl">
-              Stop hiring three vendors who don't talk to each other. The Local Growth Engine™ handles attraction, conversion, closing, and scaling — one system, one team, one result.
+              It's called the Local Growth Engine™. One team does all of it, so you're not managing a video company, an ads guy and a piece of software that don't talk to each other.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
@@ -176,22 +176,22 @@ const Hero: React.FC = () => {
               <div className="flex flex-wrap gap-4 text-xs md:text-sm text-brand-silver font-medium">
                 <div className="flex items-center">
                   <CheckCircle2 className="w-4 h-4 text-brand-purple mr-2" />
-                  Only 5 Spots/Quarter
+                  5 new clients per quarter
                 </div>
                 <div className="flex items-center">
                   <MapPin className="w-4 h-4 text-brand-purple mr-2" />
-                  Serving NJ & NYC Metro
+                  North & Central NJ, NYC
                 </div>
                 <div className="flex items-center">
                   <CheckCircle2 className="w-4 h-4 text-brand-purple mr-2" />
-                  90-Day System
+                  Built in 90 days
                 </div>
               </div>
             </div>
 
             {/* County Carousel Section */}
             <div className="mt-8">
-              <p className="text-center text-sm text-gray-400 mb-4">Serving business owners across:</p>
+              <p className="text-center text-sm text-gray-400 mb-4">Working with owners across:</p>
               
               <div className="relative w-full max-w-xl mx-auto overflow-hidden h-[50px] county-mask">
                 <div className="animate-scroll-counties">

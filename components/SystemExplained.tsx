@@ -9,33 +9,33 @@ const SystemExplained: React.FC = () => {
       id: 1,
       title: "ATTRACT",
       icon: <Magnet className="w-8 h-8 text-white" />,
-      desc: "Strategic positioning and CEO-led brand building. Professional video showcasing your expertise across Bergen County to Monmouth County.",
-      result: "Build recognition so local prospects know & trust you before they call",
-      outputs: "Brand Identity • Video Library • Organic Strategy"
+      desc: "We film you, your team and your work: finished jobs for contractors, the dentist and the office for practices. People in your towns get to know you before they ever need you.",
+      result: "Local people know and trust you before they call",
+      outputs: "Messaging • Video Library • Social Content"
     },
     {
       id: 2,
       title: "CONVERT",
       icon: <Filter className="w-8 h-8 text-white" />,
-      desc: "Targeted ads putting your brand in front of ready-to-buy homeowners from Wayne to Manalapan. Multi-channel lead capture that never misses.",
-      result: "Expect 15-30 qualified leads per month at full capacity",
+      desc: "Ads put those videos in front of homeowners and patients in the towns you want. Each service gets its own page with a simple way to request an estimate or book a visit.",
+      result: "The goal: 10-20 qualified appointments a month",
       outputs: "Ad Campaigns • Landing Pages • Lead Capture"
     },
     {
       id: 3,
       title: "CLOSE",
       icon: <Handshake className="w-8 h-8 text-white" />,
-      desc: "GoHighLevel CRM automation that nurtures every lead 24/7. Consistent organic content keeps you top of mind. Turn conversations into contracts while you're on job sites.",
-      result: "Decreased sales cycles — leads arrive pre-sold on you",
-      outputs: "Automated Follow-up • Appt Setting • Sales Ops"
+      desc: "Every enquiry gets a text and an email back within minutes, day or night, with a link to book. Nothing sits in an inbox while you're on a job or with a patient.",
+      result: "Fewer lost leads, and people arrive already sold on you",
+      outputs: "Instant Follow-up • Online Booking • Lead Tracking"
     },
     {
       id: 4,
       title: "SCALE",
       icon: <TrendingUp className="w-8 h-8 text-white" />,
-      desc: "Scale what's winning. Visibility compounds results. Pipeline expands. Revenue follows.",
+      desc: "Every month you see what was spent, how many leads and appointments it produced, and what each one cost. We put more behind what works and add services or towns when you're ready.",
       result: "",
-      outputs: "Analytics • Optimization • Expansion Strategy"
+      outputs: "Monthly Reporting • Tuning • New Services & Towns"
     }
   ];
 
@@ -47,10 +47,10 @@ const SystemExplained: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            The 4 Stages That Build Market Leaders
+            How It Works: Four Stages, One Team
           </h2>
           <p className="text-xl text-brand-silver max-w-3xl mx-auto">
-            Each stage feeds the next. All stages work together. Set up once, scales forever.
+            Each stage feeds the next, and the same people run all four.
           </p>
         </div>
 
@@ -102,12 +102,12 @@ const SystemExplained: React.FC = () => {
           </div>
 
           <div className="mt-16 text-center">
-            <p className="text-brand-silver mb-8">It's not a campaign. It's a complete growth engine.</p>
+            <p className="text-brand-silver mb-8">It's not a one-off campaign. It's a system that keeps running.</p>
             <Link 
               to="/book"
               className="inline-flex items-center justify-center px-8 py-4 bg-brand-purple hover:bg-brand-purpleLight text-white rounded-lg font-bold text-lg transition-all shadow-lg hover:shadow-brand-purple/50"
             >
-              See How This Works for Your Trade →
+              Book Your Free Growth Audit →
             </Link>
           </div>
         </div>

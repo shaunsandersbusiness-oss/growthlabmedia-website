@@ -54,7 +54,7 @@ const BookingPage: React.FC = () => {
               </h1>
 
               <p className="text-brand-silver text-lg mb-8 leading-relaxed">
-                A 45-minute deep dive where we map your current growth engine, identify the gaps costing you leads, and show you exactly what a complete system looks like for your trade and market.
+                A 45-minute call for contractors and dental practices. We look at how you get work today, find where leads are being lost, and show you what a complete system would look like for your trade or practice.
               </p>
 
               <ul className="space-y-4 mb-8">
@@ -110,9 +110,9 @@ const BookingPage: React.FC = () => {
                 <h3 className="text-lg font-bold text-white mb-3">What happens on this call:</h3>
                 <ul className="space-y-2">
                   {[
-                    "Map your current growth engine",
-                    "Identify gaps costing you leads",
-                    "See the complete system for your trade",
+                    "Review how you get work today",
+                    "Find where leads are being lost",
+                    "See the complete system for your trade or practice",
                     "Get a clear roadmap (no pressure)"
                   ].map((item, i) => (
                     <li key={i} className="flex items-center text-sm text-gray-300">

@@ -56,7 +56,7 @@ write('llms.txt', `# ${SITE.name}
 - Based in: ${SITE.base.city}, ${SITE.base.region}
 - Founder: ${SITE.founder}
 - Contact: ${SITE.email}
-- Who it works with: local service businesses (contractors, HVAC, roofing, plumbing, electrical, landscaping, medical and dental practices, law firms, auto services, salons, gyms) doing about $250K or more in annual revenue
+- Who it works with: ${SITE.audience}
 - Service area: ${SITE.areas.join('; ')}
 - How it works: the ${SITE.system} has four stages run by one team: Attract (brand, video, organic content), Convert (ad campaigns, landing pages, lead capture), Close (CRM, automated follow-up, appointment setting), Scale (analytics, optimization, expansion). Implementation takes about 90 days. The agency takes on five new businesses per quarter.
 - First step: a free 45-minute Local Growth Audit: ${SITE.url}/book
