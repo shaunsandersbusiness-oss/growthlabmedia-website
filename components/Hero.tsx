@@ -62,7 +62,7 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-xl md:text-2xl text-brand-silver font-light leading-relaxed max-w-2xl">
-              We build and run the marketing for <span className="text-white font-medium">contractors</span>, <span className="text-white font-medium">dental practices</span> and local businesses like them in New Jersey and New York City: the video, the ads, and the follow-up that turns an enquiry into a booked appointment. One team, one system: the Local Growth Engine™.
+              We build and run the marketing for <span className="text-white font-medium">contractors</span>, <span className="text-white font-medium">dental practices</span> and <span className="text-white font-medium">local businesses like them</span> in New Jersey and New York City: the video, the ads, and the follow-up that turns an enquiry into a booked appointment. One team, one system: the Local Growth Engine™.
             </p>
 
             <p className="text-sm md:text-base text-brand-silver max-w-xl">
