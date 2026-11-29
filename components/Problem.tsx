@@ -60,7 +60,7 @@ const Problem: React.FC = () => {
 
         <div className="mt-12 md:mt-16 text-center">
           <p className="text-2xl md:text-3xl font-bold text-brand-purple mb-4">
-            What if one team owned all of it, from the first video to the booked appointment?
+            What if one team owned all of it, from the plan to the booked appointment?
           </p>
           <p className="text-lg text-gray-500">
             That's the Local Growth Engine™.

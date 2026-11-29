@@ -33,9 +33,9 @@ const SystemExplained: React.FC = () => {
       id: 4,
       title: "SCALE",
       icon: <TrendingUp className="w-8 h-8 text-white" />,
-      desc: "Every month you see what was spent, how many leads and appointments it produced, and what each one cost. We put more behind what works and add services or towns when you're ready.",
+      desc: "Every month you see what was spent, how many leads and appointments it produced, and what each one cost. We put more behind what works, use AI to keep up with changes in trends and your market, and adapt the plan as they shift.",
       result: "",
-      outputs: "Monthly Reporting • Tuning • New Services & Towns"
+      outputs: "Monthly Reporting • Adapting to Trends • New Services & Towns"
     }
   ];
 
@@ -50,8 +50,15 @@ const SystemExplained: React.FC = () => {
             How It Works: Four Stages, One Team
           </h2>
           <p className="text-xl text-brand-silver max-w-3xl mx-auto">
-            Each stage feeds the next, and the same people run all four.
+            It starts with a plan built around your customers. Then each stage feeds the next, and the same people run all four.
           </p>
+        </div>
+
+        {/* Before stage one: the plan */}
+        <div className="max-w-3xl mx-auto mb-16 md:mb-20 rounded-2xl border border-brand-purple/40 bg-brand-purple/10 p-6 md:p-8 text-center">
+          <div className="text-xs uppercase tracking-wider font-bold text-brand-purpleLight mb-2">First, the plan</div>
+          <h3 className="text-2xl font-bold text-white mb-3">We start by understanding your customers</h3>
+          <p className="text-gray-300 leading-relaxed">Before anything is filmed or any ad runs, we use AI to study who your customers are, what they are looking for and what is working in your market. From that we build your plan, your SEO, your website and your strategy. Everything in the four stages below comes out of it.</p>
         </div>
 
         <div className="relative">

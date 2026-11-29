@@ -52,7 +52,7 @@ export const PAGES: Page[] = [
       },
       {
         h2: 'Where AI comes in',
-        body: ['We use AI to understand your customers: what they are looking for, what they ask before they call, and what makes them choose one business over another. That understanding shapes the video, the website and the ads, so they convert into booked appointments.'],
+        body: ['We use AI to understand your customers and to build the plan, the SEO, the website and the strategy around them. That shapes the video and the ads, so they convert into booked appointments. We also use it to keep up with changes in trends and in your market, and adapt your marketing as they shift.'],
       },
       {
         h2: 'Why video on its own rarely pays for itself',
@@ -120,13 +120,14 @@ export const PAGES: Page[] = [
     intro: 'Growth Lab Media builds a complete lead-generation system for local service businesses, called the Local Growth Engine™. One team handles how people find you, how they enquire, how they are followed up and how the results are measured. Our goal for a client is 10 to 20 qualified appointments a month.',
     sections: [
       {
-        h2: 'The four stages',
-        body: ['Each stage feeds the next, and all four are run by the same team.'],
+        h2: 'The plan, then four stages',
+        body: ['It starts with a plan. Each stage then feeds the next, and all of it is run by the same team.'],
         bullets: [
+          'First, the plan: we use AI to understand your customers and your market, and build the strategy, SEO and website from it.',
           'Attract: brand identity, a video library and an organic content strategy, so local prospects know and trust you before they call.',
           'Convert: ad campaigns, landing pages and lead capture that turn attention into enquiries.',
           'Close: automated follow-up, appointment setting and sales operations, so leads arrive pre-sold and sales cycles get shorter.',
-          'Scale: analytics, optimization and an expansion strategy for new services and territories.',
+          'Scale: analytics, optimization and an expansion strategy for new services and territories, adapting as trends and your market change.',
         ],
       },
       {

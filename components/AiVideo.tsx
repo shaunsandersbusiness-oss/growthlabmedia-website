@@ -1,12 +1,13 @@
 import React from 'react';
-import { Users, Sparkles, CalendarCheck } from 'lucide-react';
+import { Users, Sparkles, TrendingUp } from 'lucide-react';
 
-// What "AI video marketing" means here, in Shaun's words: we use AI to understand a client's customers, and use that
-// to create websites, content and ads that convert into booked appointments. Do not add other claims about how AI is used.
+// What "AI video marketing" means here, in Shaun's words: we use AI to understand a client's customers; to build the
+// plan, the SEO, the website and the strategy; to create content and ads that convert into booked appointments; and to
+// adapt to changes in trends and the market. Do not add other claims about how AI is used.
 const POINTS = [
-  { icon: <Users className="w-7 h-7" />, title: 'It starts with your customers.', body: 'We use AI to understand the people you want more of: what they are looking for, what they ask before they call, and what makes them choose one business over another.' },
-  { icon: <Sparkles className="w-7 h-7" />, title: 'Everything is built from that.', body: 'Your website, your content and your ads are created around what we learn, so they speak to those customers directly instead of sounding like every other business in town.' },
-  { icon: <CalendarCheck className="w-7 h-7" />, title: 'The goal is a booked appointment.', body: 'Not views, not clicks. Each piece is made to move someone from seeing you to getting in touch to booking a time on your calendar.' },
+  { icon: <Users className="w-7 h-7" />, title: 'A plan built around your customers.', body: 'We use AI to understand the people you want more of: what they are looking for, what they ask before they call, and what makes them choose one business over another. Your plan and strategy come from that.' },
+  { icon: <Sparkles className="w-7 h-7" />, title: 'Your website, SEO, content and ads, built from the plan.', body: 'Everything is created around what we learn, so it speaks to those customers directly and is made to convert into booked appointments, not just views and clicks.' },
+  { icon: <TrendingUp className="w-7 h-7" />, title: 'It keeps adapting.', body: 'Trends shift and your market changes. We use AI to spot what is changing and adjust your plan, your content and your ads, so your marketing does not go stale.' },
 ];
 
 const AiVideo: React.FC = () => (
@@ -15,7 +16,7 @@ const AiVideo: React.FC = () => (
       <div className="text-center mb-12">
         <span className="inline-block text-xs uppercase tracking-wider font-bold text-brand-purpleLight border border-brand-purple/40 rounded-full px-3 py-1 mb-4">Local AI video marketing agency</span>
         <h2 className="text-3xl md:text-5xl font-bold mb-4">What “AI Video Marketing” Means for You</h2>
-        <p className="text-lg md:text-xl text-brand-silver max-w-3xl mx-auto">We use AI to understand your customers, then build what gets them to book.</p>
+        <p className="text-lg md:text-xl text-brand-silver max-w-3xl mx-auto">We use AI to plan, build and keep adapting your marketing around your customers.</p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {POINTS.map(p => (
