@@ -12,6 +12,8 @@ const business = {
   name: SITE.name,
   url: SITE.url + '/',
   email: SITE.email,
+  logo: SITE.url + '/logo.png',
+  image: SITE.url + '/og-image.jpg',
   slogan: SITE.tagline,
   description: SITE.summary,
   address: { '@type': 'PostalAddress', addressLocality: SITE.base.city, addressRegion: SITE.base.region, addressCountry: SITE.base.country },
