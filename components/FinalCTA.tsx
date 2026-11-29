@@ -58,7 +58,7 @@ const FinalCTA: React.FC = () => {
         </div>
 
         <div className="mt-12 text-sm text-brand-silver">
-          Q2 2026: 2 of 5 spots remaining • 90-day implementation • Results that compound
+          5 new businesses per quarter • 90-day implementation • Results that compound
         </div>
       </div>
     </section>

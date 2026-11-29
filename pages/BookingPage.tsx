@@ -45,7 +45,7 @@ const BookingPage: React.FC = () => {
               <div className="mb-6">
                 <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-brand-purple/20 text-brand-purpleLight border border-brand-purple/30">
                   <span className="w-2 h-2 rounded-full bg-green-500 mr-2 animate-pulse"></span>
-                  Spots Open for Q2 2026
+                  Spots open this quarter
                 </span>
               </div>
 
@@ -142,7 +142,7 @@ const BookingPage: React.FC = () => {
             
             {/* Mobile Minimal Header (Above Calendar) */}
             <div className="md:hidden px-4 py-2 flex justify-between items-center bg-brand-black/20 border-b border-white/5 h-[40px]">
-               <h1 className="text-sm font-bold text-white m-0">Book Your Free Local Growth Audit</h1>
+               <h2 className="text-sm font-bold text-white m-0">Book Your Free Local Growth Audit</h2>
                <div className="flex items-center gap-1.5">
                  <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse"></span>
                  <span className="text-[10px] text-brand-purpleLight font-medium">Spots Open</span>

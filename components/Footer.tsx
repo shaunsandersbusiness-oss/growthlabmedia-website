@@ -1,4 +1,8 @@
 import { Instagram, Linkedin } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { PAGES } from '../content/pages';
+
+const GROUPS: [string, string][] = [['service', 'Services'], ['industry', 'Who we help'], ['area', 'Areas we serve'], ['guide', 'Guides']];
 
 const Footer: React.FC = () => {
   return (
@@ -28,20 +32,33 @@ const Footer: React.FC = () => {
           </div>
         </div>
 
+        <nav aria-label="Site" className="grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-white/10 pt-8 mb-8 text-sm">
+          {GROUPS.map(([kind, label]) => (
+            <div key={kind}>
+              <h3 className="text-white font-semibold mb-3">{label}</h3>
+              <ul className="space-y-2">
+                {PAGES.filter(p => p.kind === kind).map(p => (
+                  <li key={p.path}><Link to={p.path} className="text-brand-silver hover:text-white transition-colors">{p.nav}</Link></li>
+                ))}
+                {kind === 'guide' && <li><Link to="/book" className="text-brand-silver hover:text-white transition-colors">Free Local Growth Audit</Link></li>}
+              </ul>
+            </div>
+          ))}
+        </nav>
+
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
           <div className="mb-4 md:mb-0 text-center md:text-left">
-            <p>Serving Saddle River to Manalapan, Brooklyn to Staten Island.</p>
+            <p>Based in Staten Island, NY. Serving North and Central New Jersey, Staten Island, Brooklyn and Manhattan.</p>
             <p className="mt-1">© {new Date().getFullYear()} Growth Lab Media. All rights reserved.</p>
           </div>
           <div className="flex space-x-4">
-            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
+            <a href="mailto:hello@growthlabmedia.com" className="hover:text-white transition-colors">hello@growthlabmedia.com</a>
             <div className="flex space-x-3 border-l border-white/10 pl-4 ml-4">
               <a href="https://www.instagram.com/_shaunsanders/" target="_blank" rel="noreferrer" className="hover:text-brand-purple transition-colors">
-                <Instagram size={16} />
+                <Instagram size={16} aria-label="Instagram" />
               </a>
               <a href="https://www.linkedin.com/in/shaunsanders/" target="_blank" rel="noreferrer" className="hover:text-brand-purple transition-colors">
-                <Linkedin size={16} />
+                <Linkedin size={16} aria-label="LinkedIn" />
               </a>
             </div>
           </div>

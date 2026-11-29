@@ -1,39 +1,11 @@
 import React, { useState } from 'react';
 import { ChevronDown, ChevronUp } from 'lucide-react';
+import { HOME_FAQS } from '../content/site';
 
 const FAQ: React.FC = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
-  const faqs = [
-    {
-      q: "How is this different from hiring multiple agencies?",
-      a: "Instead of managing 3 different vendors (video, ads, automation) who don't talk to each other, you get one integrated team. We align every stage of the funnel so your messaging, targeting, and follow-up work in perfect harmony."
-    },
-    {
-      q: "What does '90-day implementation' mean exactly?",
-      a: "It takes about 90 days to build, launch, and optimize a complete system. Month 1 is strategy and build. Month 2 is launch and data gathering. Month 3 is optimization and scaling. We don't do quick fixes; we build engines."
-    },
-    {
-      q: "Why only 5 clients per quarter?",
-      a: "Building a local growth engine requires deep attention. We write the copy, shoot the video, build the CRM, and manage the ads. To maintain our quality standards and results, we strictly limit our intake."
-    },
-    {
-      q: "Do I need to provide the content?",
-      a: "No. Our video production team handles the creative. We just need your expertise for a shoot day, and we handle the editing, scripting, and distribution."
-    },
-    {
-      q: "What happens after the 90-day implementation?",
-      a: "Most clients stay on as long-term growth partners. We switch from 'build mode' to 'scale mode', continuously optimizing ads and expanding into new territories."
-    },
-    {
-      q: "How much does the Local Growth Engine cost?",
-      a: "Pricing depends on your market, competition, and growth goals. Every system is custom-scoped during your Growth Audit. What we can tell you: most clients replace $5,500+/mo in fragmented vendor spend with one integrated investment — and see measurably better results."
-    },
-    {
-      q: "Do you work with businesses outside NJ and NYC?",
-      a: "Right now, we're focused exclusively on the NJ and NYC metro area — Bergen County to Staten Island, Saddle River to Manalapan. This hyper-local focus is what makes the system work. We know your market, your competitors, and your homeowners."
-    }
-  ];
+  const faqs = HOME_FAQS;
 
   return (
     <section id="faq" className="bg-white py-24">

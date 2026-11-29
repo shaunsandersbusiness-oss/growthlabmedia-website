@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 
 const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -14,12 +14,14 @@ const Navbar: React.FC = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // On the home page these jump to a section; from any other page they go to the home page first.
+  const home = useLocation().pathname === '/';
   const navLinks = [
     { name: 'The System', href: '#system' },
     { name: 'Results', href: '#results' },
     { name: 'About', href: '#founder' },
     { name: 'FAQ', href: '#faq' },
-  ];
+  ].map(l => ({ ...l, href: home ? l.href : '/' + l.href }));
 
   return (
     <nav 

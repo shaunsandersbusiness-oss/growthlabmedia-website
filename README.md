@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# growthlabmedia.com
 
-# Run and deploy your AI Studio app
+The public website for Growth Lab Media. Hosted on Vercel; the domain is at GoDaddy. `main` is what is live.
 
-This contains everything you need to run your app locally.
+## How it works
+- React + Vite + Tailwind (compiled at build time).
+- **Every page is pre-rendered to real HTML** by `scripts/prerender.mjs`, so search engines and AI assistants can read
+  the text, titles and structured data without running JavaScript. The browser then takes over that HTML.
+- The same script writes `sitemap.xml`, `robots.txt`, `llms.txt` and the 404 page on every build.
 
-View your app in AI Studio: https://ai.studio/apps/7c8dca99-293b-42d1-b7e5-d0d1f48fbe53
+## Where to change things
+| What | File |
+|---|---|
+| Business facts: name, service area, contact, home page title and description, home FAQ | `content/site.ts` |
+| Service, industry, area and guide pages (add a page by adding an entry) | `content/pages.ts` |
+| Titles, descriptions and structured data rules | `content/head.ts` |
+| The home page sections | `components/` |
+| The template every content page uses | `pages/ContentPage.tsx` |
 
-## Run Locally
+Rules for page copy are at the top of `content/pages.ts`: only true statements about the business, lead with the direct
+answer, and no copy-paste pages with the town name swapped.
 
-**Prerequisites:**  Node.js
+## Commands
+- `npm install`
+- `npm run dev`: local preview while editing
+- `npm run build`: builds the site into `dist/` exactly as Vercel will
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+No AI model names in commit messages. Show Shaun changes on a preview before they go to `main`.

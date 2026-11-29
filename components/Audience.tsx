@@ -27,7 +27,7 @@ const Audience: React.FC = () => {
                 "Tired of scattered marketing efforts and agency-hopping",
                 "Want a predictable pipeline — not seasonal guessing games",
                 "You're a local service business that serves your community (Contractors, HVAC, Roofing, Plumbing, Electrical, Landscaping, Home Services, Real Estate, Medical/Dental Practices, Law Firms, Auto Services, Salons, Gyms, and more)",
-                "Located in Northern NJ, Brooklyn, or Staten Island (Bergen, Hudson, Essex, Union, Passaic, Middlesex County)",
+                "Located in North or Central New Jersey, Staten Island, Brooklyn, or Manhattan (Bergen, Hudson, Essex, Passaic, Morris, Union, Middlesex, Monmouth, Somerset and nearby counties)",
                 "Doing $250K+ in annual revenue (or at least $20K/month)",
                 "Ready to commit to 90 days — systems need time to compound"
               ].map((item, i) => (
