@@ -18,8 +18,8 @@ const SystemExplained: React.FC = () => {
       id: 2,
       title: "ATTENTION ENGINE",
       icon: <Megaphone className="w-8 h-8 text-white" />,
-      desc: "Ads put that content in front of the right people in the towns you want. SEO gets you found when they search, on Google and when they ask AI.",
-      result: "The right local people see you and find you",
+      desc: "Ads put that content in front of the right people in the towns you want. SEO makes sure that when someone nearby searches for what you do, or asks AI who to call, your name is the one that comes up.",
+      result: "When someone in your area needs what you do, you're the one they call",
       outputs: "Ads • SEO"
     },
     {

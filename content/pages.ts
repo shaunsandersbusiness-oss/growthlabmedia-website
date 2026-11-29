@@ -124,7 +124,7 @@ export const PAGES: Page[] = [
         body: ['Each part feeds the next, and all four are run by the same team.'],
         bullets: [
           'Brand Foundation: we use AI to research your customers and market, then build the plan and strategy, write the scripts and create the content.',
-          'Attention Engine: ads and SEO put that content in front of the right local people and get you found when they search.',
+          'Attention Engine: ads and SEO put that content in front of the right local people, so when someone in your area needs what you do, you are the one they call.',
           'Conversion Mechanism: every enquiry is followed up automatically by text and email, with a way to book.',
           'Growth Loop: using the data and your feedback, we amplify what works, remove what doesn’t, and test new things.',
         ],
