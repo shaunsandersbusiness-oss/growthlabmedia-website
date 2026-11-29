@@ -297,7 +297,7 @@ export const PAGES: Page[] = [
       },
       {
         h2: 'A result from a dental practice',
-        body: ['For World Smiles NYC, we built the website, the ad campaigns and the text and email follow-up. In under a month, their lead campaign produced 40 leads at $20.77 each and 6 qualified appointments from $830.91 in ad spend. The full numbers are in the World Smiles case study, linked below.'],
+        body: ['For World Smiles NYC, we built the website, the ad campaigns and the text and email follow-up. In under a month, their lead campaign produced 40 leads at $20.77 each and 5 qualified appointments from $830.91 in ad spend. The full numbers are in the World Smiles case study, linked below.'],
       },
       {
         h2: 'Growing the treatments you want, not just the schedule',
@@ -425,9 +425,9 @@ export const PAGES: Page[] = [
     kind: 'case',
     nav: 'World Smiles NYC',
     title: 'World Smiles NYC Case Study: 40 Dental Leads in Under a Month',
-    description: 'How World Smiles NYC, a dental practice, got 40 leads at $20.77 each and 6 qualified appointments in under a month from $830.91 in ads.',
-    h1: 'World Smiles NYC: 40 leads and 6 qualified appointments in under a month',
-    intro: 'World Smiles NYC is a dental practice in New York City. We built them the full system: a website, ad campaigns, and automatic follow-up by text and email. In under a month, the lead campaign brought in 40 leads at $20.77 each, and 6 became qualified appointments.',
+    description: 'How World Smiles NYC, a dental practice, got 40 leads at $20.77 each and 5 qualified appointments in under a month from $830.91 in ads.',
+    h1: 'World Smiles NYC: 40 leads and 5 qualified appointments in under a month',
+    intro: 'World Smiles NYC is a dental practice in New York City. We built them the full system: a website, ad campaigns, and automatic follow-up by text and email. In under a month, the lead campaign brought in 40 leads at $20.77 each, and 5 became qualified appointments.',
     facts: [
       ['Client', 'World Smiles NYC'],
       ['Business', 'Dental practice, New York City'],
@@ -437,8 +437,8 @@ export const PAGES: Page[] = [
     stats: [
       { label: 'Leads', value: '40', note: 'from one campaign' },
       { label: 'Cost per lead', value: '$20.77', note: '$830.91 total ad spend' },
-      { label: 'Qualified appointments', value: '6', note: 'about 1 in 7 leads' },
-      { label: 'Per qualified appointment', value: '$138', note: 'in ad spend' },
+      { label: 'Qualified appointments', value: '5', note: 'from the ads, 1 in 8 leads' },
+      { label: 'Per qualified appointment', value: '$166', note: 'in ad spend' },
     ],
     statsNote: 'Source: the World Smiles lead campaign in Meta Ads, campaign to date as of November 29, 2026 (6,160 people reached, 12,813 impressions). Qualified appointments are counted by Growth Lab Media.',
     sections: [
@@ -459,13 +459,13 @@ export const PAGES: Page[] = [
       {
         h2: 'The results',
         body: [
-          'In under a month, the lead campaign spent $830.91 and produced 40 leads, a cost of $20.77 per lead. Six of those leads became qualified appointments, which works out to about $138 in ad spend per qualified appointment.',
-          'Beyond the ads, World Smiles is also getting organic enquiries from people who found the practice through AI assistants, and its Instagram following is growing.',
+          'In under a month, the lead campaign spent $830.91 and produced 40 leads, a cost of $20.77 per lead. Five of those leads became qualified appointments, which works out to about $166 in ad spend per qualified appointment.',
+          'Beyond the ads, World Smiles is also getting organic enquiries from people who found the practice through AI assistants, and its Instagram following is growing. Those are counted separately from the ad numbers above.',
         ],
       },
       {
         h2: 'Why it worked',
-        body: ['A lead is only a name and a number until someone replies. Because every enquiry gets an automatic text and email with a way to book, leads are not left waiting while the front desk is busy with patients. That is the difference between 40 form fills and 6 appointments on the calendar.'],
+        body: ['A lead is only a name and a number until someone replies. Because every enquiry gets an automatic text and email with a way to book, leads are not left waiting while the front desk is busy with patients. That is the difference between 40 form fills and 5 appointments on the calendar.'],
       },
       {
         h2: 'What these numbers do and don’t show',
@@ -475,7 +475,7 @@ export const PAGES: Page[] = [
     faqs: [
       { q: 'How long did this take?', a: 'Under one month from the campaign starting.' },
       { q: 'What did the ads cost per lead?', a: '$20.77. The campaign spent $830.91 and produced 40 leads.' },
-      { q: 'How many leads turned into appointments?', a: 'Six qualified appointments from 40 leads, which is about $138 of ad spend per qualified appointment.' },
+      { q: 'How many leads turned into appointments?', a: 'Five qualified appointments from 40 leads, which is about $166 of ad spend per qualified appointment. Enquiries that came through AI assistants are counted separately.' },
     ],
     related: ['/dental-practice-marketing', '/facebook-ads-for-local-businesses', '/crm-and-follow-up-automation', '/case-studies/aker'],
   },

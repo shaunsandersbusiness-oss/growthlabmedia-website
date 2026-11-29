@@ -54,7 +54,7 @@ const BookingPage: React.FC = () => {
               </h1>
 
               <p className="text-brand-silver text-lg mb-8 leading-relaxed">
-                A 45-minute call for local service business owners. We look at how you get work today, find where leads are being lost, and show you what a complete system would look like for your kind of business.
+                A 45-minute call for contractors, dental practices and other local service business owners. We look at how you get work today, find where leads are being lost, and show you what a complete system would look like for your kind of business.
               </p>
 
               <ul className="space-y-4 mb-8">

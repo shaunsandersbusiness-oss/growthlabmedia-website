@@ -8,7 +8,7 @@ const Audience: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Built for Local Service Businesses
+            Built for Contractors, Dental Practices and Businesses Like Them
           </h2>
           <p className="text-brand-silver">We take on five new businesses a quarter, so fit matters.</p>
         </div>
@@ -24,7 +24,7 @@ const Audience: React.FC = () => {
             </h3>
             <ul className="space-y-4">
               {[
-                "You run a local service business: contracting, remodeling, HVAC, plumbing, electrical, roofing, landscaping, pool installation, auto services, a dental practice, or something similar",
+                "You run a contracting company or a dental practice, or another local service business that wins work the same way: HVAC, plumbing, electrical, roofing, landscaping, pool installation, auto services and similar",
                 "You want a calendar you can plan around, not feast-or-famine months",
                 "You're in North or Central New Jersey, Staten Island, Brooklyn or Manhattan",
                 "You're doing $250K or more a year",

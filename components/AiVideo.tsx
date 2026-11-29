@@ -25,7 +25,7 @@ const AiVideo: React.FC = () => (
           </div>
         ))}
       </div>
-      <p className="text-center text-brand-silver mt-10 max-w-2xl mx-auto">The video is still you. People hire the business they have seen and trust. AI helps us make more of it, faster, and get it in front of the right people.</p>
+      <p className="text-center text-brand-silver mt-10 max-w-2xl mx-auto">The video is still you. People hire the contractor, the dentist or the shop they have seen and trust. AI helps us make more of it, faster, and get it in front of the right people.</p>
     </div>
   </section>
 );

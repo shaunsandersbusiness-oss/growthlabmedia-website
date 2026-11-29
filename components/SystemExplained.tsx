@@ -9,7 +9,7 @@ const SystemExplained: React.FC = () => {
       id: 1,
       title: "ATTRACT",
       icon: <Magnet className="w-8 h-8 text-white" />,
-      desc: "We film you, your team and your work: finished jobs, the shop, the office, the people customers will actually meet. People in your towns get to know you before they ever need you.",
+      desc: "We film you, your team and your work: finished jobs for a contractor, the dentist and the office for a practice, the shop floor for anyone else. People in your towns get to know you before they ever need you.",
       result: "Local people know and trust you before they call",
       outputs: "Messaging • Video Library • Social Content"
     },
@@ -17,7 +17,7 @@ const SystemExplained: React.FC = () => {
       id: 2,
       title: "CONVERT",
       icon: <Filter className="w-8 h-8 text-white" />,
-      desc: "Ads put those videos in front of the right people in the towns you want. Each service gets its own page with a simple way to request an estimate or book a visit.",
+      desc: "Ads put those videos in front of homeowners, patients and customers in the towns you want. Each service gets its own page with a simple way to request an estimate or book a visit.",
       result: "The goal: 10-20 qualified appointments a month",
       outputs: "Ad Campaigns • Landing Pages • Lead Capture"
     },

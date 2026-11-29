@@ -26,7 +26,7 @@ export const SITE = {
 export const HOME = {
   title: 'Growth Lab Media | Local AI Video Marketing Agency, NJ & NYC',
   description:
-    'A local AI video marketing agency for service businesses in NJ and NYC: contractors, HVAC, pool installers, auto shops, dental practices and more.',
+    'A local AI video marketing agency for contractors, dental practices and other local service businesses in NJ and NYC. Video, ads and follow-up from one team.',
 };
 export const BOOK = {
   title: 'Book a Free Local Growth Audit | Growth Lab Media',
@@ -35,7 +35,7 @@ export const BOOK = {
 };
 
 export const HOME_FAQS = [
-  { q: 'What kinds of businesses do you work with?', a: "Local service businesses: the kind where a customer picks who to call and trust matters. That includes contractors and remodelers, HVAC, plumbing and electrical companies, roofers, landscapers, pool installers, auto shops and dental practices. If yours isn't on that list but works the same way, book an audit and we'll tell you honestly whether we're the right fit." },
+  { q: 'Do you only work with contractors and dental practices?', a: "No. They are who we work with most, but the same system fits any local service business where a customer picks who to call and trust matters: HVAC, plumbing and electrical companies, roofers, landscapers, pool installers, auto shops and more. If yours isn't on that list but works the same way, book an audit and we'll tell you honestly whether we're the right fit." },
   { q: 'What does “AI video marketing” mean?', a: 'We film real video of you and your business. AI then helps us edit faster and turn one shoot into many short videos and ad versions, helps your business get recommended when people ask AI assistants who to call, and replies to every enquiry automatically by text and email. You do not have to learn or manage any of it.' },
   { q: 'How soon will I see leads?', a: 'Plan on 90 days for the full system. Month 1 is strategy, filming and build. Month 2 the ads go live and we gather data. Month 3 we tune what is working and scale it. One client had 15 qualified prospects within two weeks, but we would rather you plan on the full 90 days.' },
   { q: 'How is this different from hiring an agency, an ads person or a lead service?', a: "Most of those do one piece: the video, or the ads, or the software. We do all of it as one team, so the video matches the ad, the ad matches the page, and every enquiry gets a reply. The leads come from your own ads and go to you alone." },
