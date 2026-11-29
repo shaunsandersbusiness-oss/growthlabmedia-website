@@ -44,7 +44,7 @@ export const PAGES: Page[] = [
         h2: 'What you get',
         body: ['Video is part of the Brand Foundation, the first part of our Local Growth Engine™, where the research, plan, scripts and content come together. Our own production team handles it, so you are not hiring a videographer and then working out what to do with the footage.'],
         bullets: [
-          'A shoot day at your business. You bring the expertise; we handle scripting, filming and editing.',
+          'We come out to your business and film you, your team and your work. You bring the expertise; we handle the scripting, filming and editing.',
           'A library of videos built for different jobs: introducing you, answering common customer questions, showing your work, and ads.',
           'Brand identity and messaging, so every video sounds like the same business.',
           'A plan for where each video goes: organic social, paid ads, your landing pages and your follow-up messages.',
@@ -67,7 +67,7 @@ export const PAGES: Page[] = [
       },
     ],
     faqs: [
-      { q: 'Do I need to write scripts or provide footage?', a: 'No. Our video production team handles the creative. We need your expertise for a shoot day, and we handle the scripting, editing and distribution.' },
+      { q: 'Do I need to write scripts or provide footage?', a: 'No. Our video production team handles the creative. We come out to your business for a day of filming, and we handle the scripting, editing and distribution.' },
       { q: 'Can I hire you for video only?', a: 'Video is built as part of the Local Growth Engine™, alongside ads, lead capture and follow-up. That is what makes it produce leads. The free Growth Audit is where we scope what your business actually needs.' },
       { q: 'Where do you film?', a: 'On location at your business. We are based in Staten Island and work across North and Central New Jersey, Staten Island, Brooklyn and Manhattan.' },
     ],
@@ -86,7 +86,7 @@ export const PAGES: Page[] = [
         h2: 'How our ad campaigns are built',
         body: ['Ads are half of the Attention Engine, the second part of the Local Growth Engine™ (the other half is SEO). Each campaign has three parts that are built together:'],
         bullets: [
-          'The ad itself, using video and messaging from your shoot so it looks like you and not a stock template.',
+          'The ad itself, made from video we film at your business. People see you, your team and your real work, not stock footage.',
           'A landing page written for that one offer, instead of sending traffic to a generic home page.',
           'Lead capture that drops every enquiry straight into your CRM, where follow-up starts automatically.',
         ],
@@ -208,7 +208,7 @@ export const PAGES: Page[] = [
         h2: 'What we build for a contractor',
         body: [],
         bullets: [
-          'Video of finished jobs, your crew and you explaining how you work, filmed on a shoot day.',
+          'Video of finished jobs, your crew and you explaining how you work. We come out to your jobs and film it.',
           'Ad campaigns aimed at homeowners in the specific towns and counties you want to work in.',
           'A landing page for each service you want more of, with a simple way to request an estimate.',
           'Automatic follow-up by text and email, so an enquiry at 9pm still gets a reply, and a calendar for booking the estimate.',
@@ -308,7 +308,7 @@ export const PAGES: Page[] = [
     faqs: [
       { q: 'Can you promote specific treatments rather than the practice in general?', a: 'Yes. Campaigns and landing pages are built around the specific treatments you want more of.' },
       { q: 'Will my front desk have to set up new software?', a: 'No. We build and manage the system. Your team works from a list of new enquiries and a calendar of booked visits.' },
-      { q: 'Does the dentist have to be on camera?', a: 'It works best when patients can meet the dentist before they visit, and we make the shoot day easy. We handle the scripting, filming and editing.' },
+      { q: 'Does the dentist have to be on camera?', a: 'It works best when patients can meet the dentist before they visit, and we come to the practice and make the filming easy. We handle the scripting, filming and editing.' },
       { q: 'Do you work with practices outside NJ and NYC?', a: 'No. We focus on North and Central New Jersey, Staten Island, Brooklyn and Manhattan.' },
     ],
     related: ['/case-studies/world-smiles', '/crm-and-follow-up-automation', '/video-marketing', '/nyc-marketing-agency'],

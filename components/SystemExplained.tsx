@@ -10,7 +10,7 @@ const SystemExplained: React.FC = () => {
       id: 1,
       title: "BRAND FOUNDATION",
       icon: <Layers className="w-8 h-8 text-white" />,
-      desc: "Before anything goes out, we use AI to research your customers and your market. From that we build the plan and the strategy, write the scripts and create the content.",
+      desc: "Before anything goes out, we use AI to research your customers and your market. From that we build the plan and the strategy, write the scripts, and come out to your business to film the content.",
       result: "Everything that follows is built on knowing your customers",
       outputs: "Research • Plan • Strategy • Scripts • Content"
     },
