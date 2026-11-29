@@ -48,10 +48,10 @@ const SystemExplained: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            How It Works: Four Parts, One Team
+            The Local Growth Engine™: Four Parts, One Team
           </h2>
           <p className="text-xl text-brand-silver max-w-3xl mx-auto">
-            Each part feeds the next, and the same people run all four.
+            This is how it works. Each part feeds the next, and the same people run all four.
           </p>
         </div>
 
