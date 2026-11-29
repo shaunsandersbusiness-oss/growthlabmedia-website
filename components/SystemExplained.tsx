@@ -1,41 +1,42 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Magnet, Filter, Handshake, TrendingUp, ArrowDown } from 'lucide-react';
+import { Layers, Megaphone, MessagesSquare, RefreshCw, ArrowDown } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const SystemExplained: React.FC = () => {
+  // The four parts of the Local Growth Engine™, in Shaun's words. Keep these names the same everywhere on the site.
   const stages = [
     {
       id: 1,
-      title: "ATTRACT",
-      icon: <Magnet className="w-8 h-8 text-white" />,
-      desc: "We film you, your team and your work: finished jobs for a contractor, the dentist and the office for a practice, the shop floor for anyone else. People in your towns get to know you before they ever need you.",
-      result: "Local people know and trust you before they call",
-      outputs: "Messaging • Video Library • Social Content"
+      title: "BRAND FOUNDATION",
+      icon: <Layers className="w-8 h-8 text-white" />,
+      desc: "Before anything goes out, we use AI to research your customers and your market. From that we build the plan and the strategy, write the scripts and create the content.",
+      result: "Everything that follows is built on knowing your customers",
+      outputs: "Research • Plan • Strategy • Scripts • Content"
     },
     {
       id: 2,
-      title: "CONVERT",
-      icon: <Filter className="w-8 h-8 text-white" />,
-      desc: "Ads put those videos in front of homeowners, patients and customers in the towns you want. Each service gets its own page with a simple way to request an estimate or book a visit.",
-      result: "The goal: 10-20 qualified appointments a month",
-      outputs: "Ad Campaigns • Landing Pages • Lead Capture"
+      title: "ATTENTION ENGINE",
+      icon: <Megaphone className="w-8 h-8 text-white" />,
+      desc: "Ads put that content in front of the right people in the towns you want. SEO gets you found when they search, on Google and when they ask AI.",
+      result: "The right local people see you and find you",
+      outputs: "Ads • SEO"
     },
     {
       id: 3,
-      title: "CLOSE",
-      icon: <Handshake className="w-8 h-8 text-white" />,
-      desc: "Every enquiry gets an automatic text and email reply with a link to book, day or night. Nothing sits in an inbox while you're on a job or with a customer.",
-      result: "Fewer lost leads, and people arrive already sold on you",
-      outputs: "Instant Follow-up • Online Booking • Lead Tracking"
+      title: "CONVERSION MECHANISM",
+      icon: <MessagesSquare className="w-8 h-8 text-white" />,
+      desc: "Every enquiry is followed up automatically by text and email, with a way to book. Nothing sits in an inbox while you're on a job or with a customer.",
+      result: "The goal: 10-20 qualified appointments a month",
+      outputs: "Automated Follow-up • SMS • Email"
     },
     {
       id: 4,
-      title: "SCALE",
-      icon: <TrendingUp className="w-8 h-8 text-white" />,
-      desc: "Every month you see what was spent, how many leads and appointments it produced, and what each one cost. We put more behind what works, use AI to keep up with changes in trends and your market, and adapt the plan as they shift.",
-      result: "",
-      outputs: "Monthly Reporting • Adapting to Trends • New Services & Towns"
+      title: "GROWTH LOOP",
+      icon: <RefreshCw className="w-8 h-8 text-white" />,
+      desc: "We look at the data and your feedback, then do three things: amplify what works, remove what doesn't, and test something new. Then we do it again.",
+      result: "It gets better every month it runs",
+      outputs: "Amplify • Remove • Test"
     }
   ];
 
@@ -47,18 +48,11 @@ const SystemExplained: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-20">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            How It Works: Four Stages, One Team
+            How It Works: Four Parts, One Team
           </h2>
           <p className="text-xl text-brand-silver max-w-3xl mx-auto">
-            It starts with a plan built around your customers. Then each stage feeds the next, and the same people run all four.
+            Each part feeds the next, and the same people run all four.
           </p>
-        </div>
-
-        {/* Before stage one: the plan */}
-        <div className="max-w-3xl mx-auto mb-16 md:mb-20 rounded-2xl border border-brand-purple/40 bg-brand-purple/10 p-6 md:p-8 text-center">
-          <div className="text-xs uppercase tracking-wider font-bold text-brand-purpleLight mb-2">First, the plan</div>
-          <h3 className="text-2xl font-bold text-white mb-3">We start by understanding your customers</h3>
-          <p className="text-gray-300 leading-relaxed">Before anything is filmed or any ad runs, we use AI to study who your customers are, what they are looking for and what is working in your market. From that we build your plan, your SEO, your website and your strategy. Everything in the four stages below comes out of it.</p>
         </div>
 
         <div className="relative">

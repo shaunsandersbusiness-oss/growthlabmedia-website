@@ -61,7 +61,7 @@ const BookingPage: React.FC = () => {
                 {[
                   "Full audit of your current marketing — ads, content, CRM, and follow-up",
                   "Custom competitor analysis for your specific service area",
-                  "A clear plan showing what we would build for your business, stage by stage",
+                  "A clear plan showing what we would build for your business, step by step",
                   "No pressure, no contracts — just clarity on what's possible"
                 ].map((item, i) => (
                   <li key={i} className="flex items-start">

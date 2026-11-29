@@ -21,14 +21,14 @@ const Footer: React.FC = () => {
             </a>
           </div>
           
-          <div className="flex space-x-6 text-sm text-brand-silver">
-            <span>Attract</span>
+          <div className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-sm text-brand-silver">
+            <span>Brand Foundation</span>
             <span className="text-brand-purple">•</span>
-            <span>Convert</span>
+            <span>Attention Engine</span>
             <span className="text-brand-purple">•</span>
-            <span>Close</span>
+            <span>Conversion Mechanism</span>
             <span className="text-brand-purple">•</span>
-            <span>Scale</span>
+            <span>Growth Loop</span>
           </div>
         </div>
 

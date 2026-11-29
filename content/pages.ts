@@ -42,7 +42,7 @@ export const PAGES: Page[] = [
     sections: [
       {
         h2: 'What you get',
-        body: ['Video is the first stage of our Local Growth Engine™, the stage we call Attract. Our own production team handles it, so you are not hiring a videographer and then working out what to do with the footage.'],
+        body: ['Video is part of the Brand Foundation, the first part of our Local Growth Engine™, where the research, plan, scripts and content come together. Our own production team handles it, so you are not hiring a videographer and then working out what to do with the footage.'],
         bullets: [
           'A shoot day at your business. You bring the expertise; we handle scripting, filming and editing.',
           'A library of videos built for different jobs: introducing you, answering common customer questions, showing your work, and ads.',
@@ -84,7 +84,7 @@ export const PAGES: Page[] = [
     sections: [
       {
         h2: 'How our ad campaigns are built',
-        body: ['Ads are the Convert stage of the Local Growth Engine™. Each campaign has three parts that are built together:'],
+        body: ['Ads are half of the Attention Engine, the second part of the Local Growth Engine™ (the other half is SEO). Each campaign has three parts that are built together:'],
         bullets: [
           'The ad itself, using video and messaging from your shoot so it looks like you and not a stock template.',
           'A landing page written for that one offer, instead of sending traffic to a generic home page.',
@@ -120,14 +120,13 @@ export const PAGES: Page[] = [
     intro: 'Growth Lab Media builds a complete lead-generation system for local service businesses, called the Local Growth Engine™. One team handles how people find you, how they enquire, how they are followed up and how the results are measured. Our goal for a client is 10 to 20 qualified appointments a month.',
     sections: [
       {
-        h2: 'The plan, then four stages',
-        body: ['It starts with a plan. Each stage then feeds the next, and all of it is run by the same team.'],
+        h2: 'The four parts',
+        body: ['Each part feeds the next, and all four are run by the same team.'],
         bullets: [
-          'First, the plan: we use AI to understand your customers and your market, and build the strategy, SEO and website from it.',
-          'Attract: brand identity, a video library and an organic content strategy, so local prospects know and trust you before they call.',
-          'Convert: ad campaigns, landing pages and lead capture that turn attention into enquiries.',
-          'Close: automated follow-up, appointment setting and sales operations, so leads arrive pre-sold and sales cycles get shorter.',
-          'Scale: analytics, optimization and an expansion strategy for new services and territories, adapting as trends and your market change.',
+          'Brand Foundation: we use AI to research your customers and market, then build the plan and strategy, write the scripts and create the content.',
+          'Attention Engine: ads and SEO put that content in front of the right local people and get you found when they search.',
+          'Conversion Mechanism: every enquiry is followed up automatically by text and email, with a way to book.',
+          'Growth Loop: using the data and your feedback, we amplify what works, remove what doesn’t, and test new things.',
         ],
       },
       {
@@ -160,7 +159,7 @@ export const PAGES: Page[] = [
     sections: [
       {
         h2: 'What we set up',
-        body: ['This is the Close stage of the Local Growth Engine™. It exists because most lost leads are lost after they enquire, when nobody gets back to them in time.'],
+        body: ['This is the Conversion Mechanism, the third part of the Local Growth Engine™. It exists because most lost leads are lost after they enquire, when nobody gets back to them in time.'],
         bullets: [
           'A CRM with a pipeline that matches how your business really sells, from new lead to booked to won.',
           'Automated follow-up by text and email, so a new enquiry hears back straight away, including outside office hours.',
@@ -339,7 +338,7 @@ export const PAGES: Page[] = [
       },
       {
         h2: 'What we do',
-        body: ['Our Local Growth Engine™ has four stages: Attract (video and brand), Convert (ads and landing pages), Close (CRM, follow-up and appointment setting) and Scale (analytics and expansion). It takes about 90 days to build, launch and optimize.'],
+        body: ['Our Local Growth Engine™ has four parts: Brand Foundation (research, plan, strategy, scripts and content), Attention Engine (ads and SEO), Conversion Mechanism (automated follow-up by text and email) and Growth Loop (amplify what works, remove what doesn’t, test new things). It takes about 90 days to build, launch and optimize.'],
       },
     ],
     faqs: [
@@ -446,7 +445,7 @@ export const PAGES: Page[] = [
       },
       {
         h2: 'What we did',
-        body: ['We put every stage of the Local Growth Engine™ in place, run by one team:'],
+        body: ['We put every part of the Local Growth Engine™ in place, run by one team:'],
         bullets: [
           'A website for the practice.',
           'Ad campaigns on Facebook and Instagram aimed at new patients.',
@@ -484,7 +483,7 @@ export const PAGES: Page[] = [
     title: 'Aker Case Study: 17,378 Views and 12,913 People in 30 Days',
     description: 'How Aker went from 61 Instagram views to 17,378 in 30 days, reaching 12,913 people, by building brand awareness with short video before running ads.',
     h1: 'Aker: 17,378 views and 12,913 people reached in 30 days',
-    intro: 'Before we started, almost nobody was seeing Aker online: 61 views from 5 people. Thirty days of short video later, 12,913 people had seen them. This is the first stage of the Local Growth Engine™: people need to know who you are before ads can work.',
+    intro: 'Before we started, almost nobody was seeing Aker online: 61 views from 5 people. Thirty days of short video later, 12,913 people had seen them. This is the Brand Foundation, the first part of the Local Growth Engine™: people need to know who you are before ads can work.',
     facts: [
       ['Client', 'Aker'],
       ['Focus', 'Brand awareness'],
@@ -505,7 +504,7 @@ export const PAGES: Page[] = [
       },
       {
         h2: 'What we did',
-        body: ['We started with the Attract stage of the Local Growth Engine™: short video, published consistently as Instagram Reels, built to introduce the business to people who had never heard of it.'],
+        body: ['We started with the Brand Foundation of the Local Growth Engine™: short video content, published consistently as Instagram Reels, built to introduce the business to people who had never heard of it.'],
       },
       {
         h2: 'The results',
@@ -523,7 +522,7 @@ export const PAGES: Page[] = [
     faqs: [
       { q: 'How long did this take?', a: 'The results cover 30 days, from October 23 to November 21. The “before” numbers cover August 24 to September 10.' },
       { q: 'Were these results from paid ads?', a: 'This case study is about brand awareness from short video. We build awareness first because ads work better once people already recognise the business.' },
-      { q: 'Does awareness turn into customers?', a: 'On its own, no. Views are the first stage. The system then uses ads, landing pages and automatic follow-up to turn that attention into booked appointments.' },
+      { q: 'Does awareness turn into customers?', a: 'On its own, no. Views are the first step. The system then uses ads, landing pages and automatic follow-up to turn that attention into booked appointments.' },
     ],
     related: ['/video-marketing', '/lead-generation', '/case-studies/world-smiles', '/local-business-marketing-guide'],
   },
@@ -578,7 +577,7 @@ export const PAGES: Page[] = [
       },
     ],
     faqs: [
-      { q: 'What is the Local Growth Engine™?', a: 'It is Growth Lab Media’s system for local service businesses. It has four stages run by one team: Attract (video and brand), Convert (ads and landing pages), Close (CRM, follow-up and appointment setting) and Scale (analytics and expansion).' },
+      { q: 'What is the Local Growth Engine™?', a: 'It is Growth Lab Media’s system for local service businesses. It has four parts run by one team: Brand Foundation (research, plan, strategy, scripts and content), Attention Engine (ads and SEO), Conversion Mechanism (automated follow-up by text and email) and Growth Loop (amplify what works, remove what doesn’t, test new things).' },
       { q: 'How much does local business marketing cost?', a: 'It depends on your market, competition and goals. Owners who piece it together from separate vendors typically spend $5,500 or more a month across video, ads and automation. We scope each system individually during a free Growth Audit.' },
       { q: 'Where does Growth Lab Media work?', a: 'North and Central New Jersey, Staten Island, Brooklyn and Manhattan. The agency is based in Staten Island, New York.' },
     ],

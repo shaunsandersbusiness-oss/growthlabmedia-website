@@ -58,7 +58,7 @@ write('llms.txt', `# ${SITE.name}
 - Contact: ${SITE.email}
 - Who it works with: ${SITE.audience}
 - Service area: ${SITE.areas.join('; ')}
-- How it works: the ${SITE.system} has four stages run by one team: Attract (brand, video, organic content), Convert (ad campaigns, landing pages, lead capture), Close (CRM, automated follow-up, appointment setting), Scale (analytics, optimization, expansion). Implementation takes about 90 days. The agency takes on five new businesses per quarter.
+- How it works: the ${SITE.system} has four parts run by one team: Brand Foundation (AI-assisted research, plan, strategy, scripts and content), Attention Engine (ads and SEO), Conversion Mechanism (automated follow-up by text and email), Growth Loop (amplify what works, remove what does not, test new things based on data and feedback). Implementation takes about 90 days. The agency takes on five new businesses per quarter.
 - First step: a free 45-minute Local Growth Audit: ${SITE.url}/book
 
 ${group('service', 'Services')}
