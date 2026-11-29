@@ -37,7 +37,7 @@ const ContentPage: React.FC<{ page: Page }> = ({ page }) => {
                 {page.stats.map(s => (
                   <div key={s.label} className="rounded-2xl border border-gray-200 bg-gray-50 p-5 text-center">
                     <div className="text-xs uppercase tracking-wider text-gray-500 font-semibold mb-3">{s.label}</div>
-                    <div className="text-sm text-gray-500">Before: {s.before}</div>
+                    {s.before && <div className="text-sm text-gray-500">Before: {s.before}</div>}
                     <div className="text-3xl md:text-4xl font-bold text-brand-purple leading-tight">{s.after}</div>
                   </div>
                 ))}

@@ -18,7 +18,7 @@ export type Page = {
   faqs: { q: string; a: string }[];
   related: string[];
   areas?: string[]; // only for area pages
-  stats?: { before: string; after: string; label: string }[]; // only for case studies: the measured numbers
+  stats?: { before?: string; after: string; label: string }[]; // only for case studies: the measured numbers
   statsNote?: string; // where the numbers come from and what periods they cover
 };
 
@@ -286,6 +286,10 @@ export const PAGES: Page[] = [
         ],
       },
       {
+        h2: 'A result from a dental practice',
+        body: ['For World Smiles NYC, we built the website, the ad campaigns and the text and email follow-up. Their lead campaign has produced 40 leads at $20.77 each and 6 qualified appointments from $830.91 in ad spend. The full numbers are in the World Smiles case study, linked below.'],
+      },
+      {
         h2: 'Growing the treatments you want, not just the schedule',
         body: ['A full hygiene schedule and a full treatment schedule are different goals. We build separate campaigns for the higher-value treatments you want more of, so the budget goes toward the cases that matter most to the practice.'],
       },
@@ -300,7 +304,7 @@ export const PAGES: Page[] = [
       { q: 'Does the dentist have to be on camera?', a: 'It works best when patients can meet the dentist before they visit, and we make the shoot day easy. We handle the scripting, filming and editing.' },
       { q: 'Do you work with practices outside NJ and NYC?', a: 'No. We focus on North and Central New Jersey, Staten Island, Brooklyn and Manhattan.' },
     ],
-    related: ['/crm-and-follow-up-automation', '/video-marketing', '/nyc-marketing-agency', '/lead-generation'],
+    related: ['/case-studies/world-smiles', '/crm-and-follow-up-automation', '/video-marketing', '/nyc-marketing-agency'],
   },
 
   // ------------------------------------------------------------------ areas
@@ -406,6 +410,59 @@ export const PAGES: Page[] = [
 
   // ------------------------------------------------------------------ case studies
   // Only numbers we can show a source for. Say what was measured, over what period, and what it does NOT show.
+  {
+    path: '/case-studies/world-smiles',
+    kind: 'case',
+    nav: 'World Smiles: 40 leads at $20.77 each',
+    title: 'World Smiles Case Study: 40 Dental Leads at $20.77 Each',
+    description: 'How World Smiles NYC, a dental practice, got 40 leads at $20.77 each and 6 qualified appointments from $830.91 in ads, with a full system behind them.',
+    h1: 'World Smiles: 40 leads and 6 qualified appointments from $830.91 in ads',
+    intro: 'World Smiles NYC is a dental practice in New York City. We built them the full system: a website, ad campaigns, and a follow-up mechanism by text and email. Their lead campaign has brought in 40 leads at $20.77 each, and 6 of those became qualified appointments.',
+    stats: [
+      { label: 'Leads', after: '40' },
+      { label: 'Cost per lead', after: '$20.77' },
+      { label: 'Qualified appointments', after: '6' },
+      { label: 'Total ad spend', after: '$830.91' },
+    ],
+    statsNote: 'From the World Smiles lead campaign in Meta Ads, campaign to date as of November 29, 2026. The campaign reached 6,160 people (12,813 impressions). Qualified appointments are counted by Growth Lab Media.',
+    sections: [
+      {
+        h2: 'What we built',
+        body: ['World Smiles has every stage of the Local Growth Engine™ in place, run by one team:'],
+        bullets: [
+          'A website for the practice.',
+          'Ad campaigns on Facebook and Instagram aimed at new patients.',
+          'A conversion mechanism: every enquiry is followed up automatically by text and email.',
+          'One system that keeps leads, appointments and results in one place, so the practice can see what is happening without piecing it together.',
+        ],
+      },
+      {
+        h2: 'The results so far',
+        body: [
+          'The lead campaign has spent $830.91 and produced 40 leads, a cost of $20.77 per lead. It reached 6,160 people.',
+          'Six of those leads became qualified appointments. That works out to about $138 in ad spend per qualified appointment, and roughly one in seven leads booking.',
+        ],
+      },
+      {
+        h2: 'Beyond the ads',
+        body: ['Paid ads are one source. World Smiles is also getting organic enquiries from people who found the practice through AI assistants, and its Instagram following is growing. Those come from the same foundation: a website and content that search engines and AI tools can read and recommend.'],
+      },
+      {
+        h2: 'Why the follow-up matters',
+        body: ['A lead is only a name and a number until someone replies. Because every enquiry gets an automatic text and email with a way to book, leads are not left waiting while the front desk is busy with patients. That is the difference between 40 form fills and 6 appointments on the calendar.'],
+      },
+      {
+        h2: 'What these numbers do and don’t show',
+        body: ['These are the campaign’s results to date: leads, cost and qualified appointments. They do not include treatment revenue, and the organic enquiries and Instagram growth are described here without figures. The campaign is still running.'],
+      },
+    ],
+    faqs: [
+      { q: 'What did the ads cost per lead?', a: '$20.77. The campaign spent $830.91 and produced 40 leads.' },
+      { q: 'How many leads turned into appointments?', a: 'Six qualified appointments from 40 leads, which is about $138 of ad spend per qualified appointment.' },
+      { q: 'What does “full system” mean here?', a: 'A website, ad campaigns, and automatic follow-up by text and email, with one place to track leads and appointments. One team built and runs all of it.' },
+    ],
+    related: ['/dental-practice-marketing', '/facebook-ads-for-local-businesses', '/crm-and-follow-up-automation', '/case-studies/aker'],
+  },
   {
     path: '/case-studies/aker',
     kind: 'case',
