@@ -62,7 +62,7 @@ const TeamFounder: React.FC = () => {
             </p>
 
             <p className="text-gray-300 leading-relaxed">
-              Based in Staten Island. We work with contractors and dental practices across New Jersey and New York City, and every system is built for this market.
+              Based in Staten Island. We work with local service businesses across New Jersey and New York City, and every system is built for this market.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-6 border-t border-white/10">

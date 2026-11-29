@@ -57,15 +57,15 @@ const Hero: React.FC = () => {
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight text-white">
-              Booked estimates. New patients. <span className="text-brand-purple block">Every month.</span>
+              <span className="block">Booked jobs.</span><span className="block">New customers.</span><span className="text-brand-purple block">Every month.</span>
             </h1>
 
             <p className="text-xl md:text-2xl text-brand-silver font-light leading-relaxed max-w-2xl">
-              We build and run the marketing for <span className="text-white font-medium">contractors</span> and <span className="text-white font-medium">dental practices</span> in New Jersey and New York City: the video, the ads, and the follow-up that turns an enquiry into a booked appointment.
+              We build and run the marketing for <span className="text-white font-medium">local service businesses</span> in New Jersey and New York City: the video, the ads, and the follow-up that turns an enquiry into a booked appointment. One team, one system: the Local Growth Engine™.
             </p>
 
-            <p className="text-base md:text-lg text-gray-400 max-w-xl">
-              It's called the Local Growth Engine™. One team does all of it, so you're not managing a video company, an ads guy and a piece of software that don't talk to each other.
+            <p className="text-sm md:text-base text-brand-silver max-w-xl">
+              <span className="text-white font-medium">Who we work with:</span> contractors, HVAC, plumbing and electrical, roofers, landscapers, pool installers, auto shops, dental practices and other local service businesses.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">

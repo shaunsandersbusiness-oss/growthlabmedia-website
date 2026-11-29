@@ -8,7 +8,7 @@ const Audience: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Built for Contractors and Dental Practices
+            Built for Local Service Businesses
           </h2>
           <p className="text-brand-silver">We take on five new businesses a quarter, so fit matters.</p>
         </div>
@@ -24,11 +24,11 @@ const Audience: React.FC = () => {
             </h3>
             <ul className="space-y-4">
               {[
-                "You run a contracting or home service company (remodeling, roofing, HVAC, plumbing, electrical, landscaping) or a dental practice",
+                "You run a local service business: contracting, remodeling, HVAC, plumbing, electrical, roofing, landscaping, pool installation, auto services, a dental practice, or something similar",
                 "You want a calendar you can plan around, not feast-or-famine months",
                 "You're in North or Central New Jersey, Staten Island, Brooklyn or Manhattan",
                 "You're doing $250K or more a year",
-                "You can take on more jobs or more patients right now",
+                "You can take on more jobs or more customers right now",
                 "You can commit to 90 days. It takes that long to build properly"
               ].map((item, i) => (
                 <li key={i} className="flex items-start text-gray-300">

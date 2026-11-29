@@ -54,7 +54,7 @@ const BookingPage: React.FC = () => {
               </h1>
 
               <p className="text-brand-silver text-lg mb-8 leading-relaxed">
-                A 45-minute call for contractors and dental practices. We look at how you get work today, find where leads are being lost, and show you what a complete system would look like for your trade or practice.
+                A 45-minute call for local service business owners. We look at how you get work today, find where leads are being lost, and show you what a complete system would look like for your kind of business.
               </p>
 
               <ul className="space-y-4 mb-8">
@@ -112,7 +112,7 @@ const BookingPage: React.FC = () => {
                   {[
                     "Review how you get work today",
                     "Find where leads are being lost",
-                    "See the complete system for your trade or practice",
+                    "See the complete system for your kind of business",
                     "Leave with a clear plan (no pressure)"
                   ].map((item, i) => (
                     <li key={i} className="flex items-center text-sm text-gray-300">

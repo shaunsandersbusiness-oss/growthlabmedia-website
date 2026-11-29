@@ -9,7 +9,7 @@ const SystemExplained: React.FC = () => {
       id: 1,
       title: "ATTRACT",
       icon: <Magnet className="w-8 h-8 text-white" />,
-      desc: "We film you, your team and your work: finished jobs for contractors, the dentist and the office for practices. People in your towns get to know you before they ever need you.",
+      desc: "We film you, your team and your work: finished jobs, the shop, the office, the people customers will actually meet. People in your towns get to know you before they ever need you.",
       result: "Local people know and trust you before they call",
       outputs: "Messaging • Video Library • Social Content"
     },
@@ -17,7 +17,7 @@ const SystemExplained: React.FC = () => {
       id: 2,
       title: "CONVERT",
       icon: <Filter className="w-8 h-8 text-white" />,
-      desc: "Ads put those videos in front of homeowners and patients in the towns you want. Each service gets its own page with a simple way to request an estimate or book a visit.",
+      desc: "Ads put those videos in front of the right people in the towns you want. Each service gets its own page with a simple way to request an estimate or book a visit.",
       result: "The goal: 10-20 qualified appointments a month",
       outputs: "Ad Campaigns • Landing Pages • Lead Capture"
     },
@@ -25,7 +25,7 @@ const SystemExplained: React.FC = () => {
       id: 3,
       title: "CLOSE",
       icon: <Handshake className="w-8 h-8 text-white" />,
-      desc: "Every enquiry gets an automatic text and email reply with a link to book, day or night. Nothing sits in an inbox while you're on a job or with a patient.",
+      desc: "Every enquiry gets an automatic text and email reply with a link to book, day or night. Nothing sits in an inbox while you're on a job or with a customer.",
       result: "Fewer lost leads, and people arrive already sold on you",
       outputs: "Instant Follow-up • Online Booking • Lead Tracking"
     },

@@ -4,8 +4,8 @@ import { Camera, Sparkles, MessageSquareReply } from 'lucide-react';
 // What "AI video marketing" means, in the owner's terms: what they get, not how the tools work.
 const POINTS = [
   { icon: <Camera className="w-7 h-7" />, title: 'Real video of you. AI does the busywork.', body: 'We film you, your crew or your team at your business. AI helps us edit faster and turn one shoot into many short videos and ad versions, so you are in front of local people every week without filming every week.' },
-  { icon: <Sparkles className="w-7 h-7" />, title: 'Found when people ask AI who to call.', body: 'More people now ask ChatGPT, Google’s AI answers and other assistants for a contractor or a dentist near them. We build your website and content so those tools can read it and recommend you. One of our dental clients is already getting enquiries this way.' },
-  { icon: <MessageSquareReply className="w-7 h-7" />, title: 'No lead left waiting.', body: 'Every enquiry gets an automatic text and email reply with a way to book, including outside office hours, so nothing sits in an inbox while you are on a job or with a patient.' },
+  { icon: <Sparkles className="w-7 h-7" />, title: 'Found when people ask AI who to call.', body: 'More people now ask ChatGPT, Google’s AI answers and other assistants for a contractor, a mechanic or a dentist near them. We build your website and content so those tools can read it and recommend you. One of our dental clients is already getting enquiries this way.' },
+  { icon: <MessageSquareReply className="w-7 h-7" />, title: 'No lead left waiting.', body: 'Every enquiry gets an automatic text and email reply with a way to book, including outside office hours, so nothing sits in an inbox while you are on a job or with a customer.' },
 ];
 
 const AiVideo: React.FC = () => (
@@ -25,7 +25,7 @@ const AiVideo: React.FC = () => (
           </div>
         ))}
       </div>
-      <p className="text-center text-brand-silver mt-10 max-w-2xl mx-auto">The video is still you. People hire the contractor or the dentist they have seen and trust. AI helps us make more of it, faster, and get it in front of the right people.</p>
+      <p className="text-center text-brand-silver mt-10 max-w-2xl mx-auto">The video is still you. People hire the business they have seen and trust. AI helps us make more of it, faster, and get it in front of the right people.</p>
     </div>
   </section>
 );

@@ -35,10 +35,10 @@ export const PAGES: Page[] = [
     path: '/video-marketing',
     kind: 'service',
     nav: 'AI video marketing',
-    title: 'AI Video Marketing for Contractors & Dentists | NJ & NYC',
-    description: 'We plan, shoot and edit video for contractors and dental practices in NJ and NYC, then put it to work in ads and follow-up so it produces leads, not just views.',
-    h1: 'AI video marketing for contractors and dental practices in New Jersey and New York City',
-    intro: 'Growth Lab Media plans, shoots and edits video for contractors and dental practices, then uses that video in ads, landing pages and follow-up. The goal is that people in your area already know and trust you before they call.',
+    title: 'AI Video Marketing for Local Service Businesses | NJ & NYC',
+    description: 'We plan, shoot and edit video for local service businesses in NJ and NYC, then put it to work in ads and follow-up so it produces leads, not just views.',
+    h1: 'AI video marketing for local service businesses in New Jersey and New York City',
+    intro: 'Growth Lab Media plans, shoots and edits video for local service businesses, then uses that video in ads, landing pages and follow-up. The goal is that people in your area already know and trust you before they call.',
     sections: [
       {
         h2: 'What you get',
@@ -66,7 +66,7 @@ export const PAGES: Page[] = [
       },
       {
         h2: 'Who this suits',
-        body: ['Businesses where trust decides who gets the call. We work mainly with contractors and home service companies (remodeling, roofing, HVAC, plumbing, electrical, landscaping) and dental practices, doing roughly $250K or more a year, that can commit to a 90-day build.'],
+        body: ['Local businesses where trust decides who gets the call: contractors, HVAC, plumbing and electrical companies, roofers, landscapers, pool installers, auto shops and dental practices, and similar. We work with businesses doing roughly $250K or more a year that can commit to a 90-day build.'],
       },
     ],
     faqs: [
@@ -81,9 +81,9 @@ export const PAGES: Page[] = [
     kind: 'service',
     nav: 'Facebook & Instagram ads',
     title: 'Facebook & Instagram Ads for Local Businesses | NJ & NYC',
-    description: 'Paid ads for contractors and dental practices, built around real video of your business and a landing page and follow-up system that turn clicks into booked appointments.',
-    h1: 'Facebook and Instagram ads for contractors and dental practices',
-    intro: 'We run paid ad campaigns on Facebook and Instagram for contractors and dental practices in New Jersey and New York City. The ads use video of your actual business, send people to a page built for that offer, and feed a follow-up system so enquiries get answered.',
+    description: 'Paid ads for local service businesses, built around real video of your business and a landing page and follow-up system that turn clicks into booked appointments.',
+    h1: 'Facebook and Instagram ads for local service businesses',
+    intro: 'We run paid ad campaigns on Facebook and Instagram for local service businesses in New Jersey and New York City. The ads use video of your actual business, send people to a page built for that offer, and feed a follow-up system so enquiries get answered.',
     sections: [
       {
         h2: 'How our ad campaigns are built',
@@ -117,10 +117,10 @@ export const PAGES: Page[] = [
     path: '/lead-generation',
     kind: 'service',
     nav: 'Lead generation',
-    title: 'Lead Generation for Contractors & Dental Practices | NJ & NYC',
-    description: 'A complete lead-generation system for contractors and dental practices: video, ads, landing pages and automated follow-up from one team, built in 90 days.',
-    h1: 'Lead generation for contractors and dental practices in NJ and NYC',
-    intro: 'Growth Lab Media builds a complete lead-generation system for contractors and dental practices, called the Local Growth Engine™. One team handles how people find you, how they enquire, how they are followed up and how the results are measured. Our goal for a client is 10 to 20 qualified appointments a month.',
+    title: 'Lead Generation for Local Service Businesses | NJ & NYC',
+    description: 'A complete lead-generation system for local service businesses: video, ads, landing pages and automated follow-up from one team, built in 90 days.',
+    h1: 'Lead generation for local service businesses in NJ and NYC',
+    intro: 'Growth Lab Media builds a complete lead-generation system for local service businesses, called the Local Growth Engine™. One team handles how people find you, how they enquire, how they are followed up and how the results are measured. Our goal for a client is 10 to 20 qualified appointments a month.',
     sections: [
       {
         h2: 'The four stages',
@@ -147,7 +147,7 @@ export const PAGES: Page[] = [
     faqs: [
       { q: 'What counts as a qualified lead?', a: 'Someone in your service area who needs what you sell and has asked to be contacted. We care about appointments that show up on your calendar, not form fills.' },
       { q: 'How many clients do you take on?', a: 'Five new businesses per quarter. We write the copy, shoot the video, build the CRM and manage the ads ourselves, so we limit intake to keep quality up.' },
-      { q: 'Who is this a fit for?', a: 'Contractors, home service companies and dental practices in North or Central New Jersey, Staten Island, Brooklyn or Manhattan, doing about $250K or more in annual revenue, that are ready to commit to 90 days.' },
+      { q: 'Who is this a fit for?', a: 'Local service businesses, from contractors and HVAC companies to pool installers, auto shops and dental practices, in North or Central New Jersey, Staten Island, Brooklyn or Manhattan, doing about $250K or more in annual revenue, that are ready to commit to 90 days.' },
     ],
     related: ['/video-marketing', '/facebook-ads-for-local-businesses', '/crm-and-follow-up-automation', '/local-business-marketing-guide'],
   },
@@ -157,7 +157,7 @@ export const PAGES: Page[] = [
     nav: 'CRM & follow-up automation',
     title: 'CRM & Lead Follow-Up Automation for Local Businesses',
     description: 'We set up your CRM, automated follow-up and appointment setting on GoHighLevel, so every lead gets a fast reply and a clear path to booking.',
-    h1: 'CRM and lead follow-up automation for contractors and dental practices',
+    h1: 'CRM and lead follow-up automation for local service businesses',
     intro: 'We build and manage the follow-up side of your marketing: a CRM, automated replies, appointment setting and a pipeline you can actually read. Growth Lab Media is GoHighLevel certified, and we set the system up for you instead of handing you software to figure out.',
     sections: [
       {
@@ -196,9 +196,9 @@ export const PAGES: Page[] = [
     kind: 'industry',
     nav: 'Contractors & home services',
     title: 'Marketing for Contractors & Home Services | NJ & NYC',
-    description: 'Lead generation for contractors, roofers, remodelers and landscapers in NJ and NYC: video of your real work, local ads and follow-up that books estimates.',
+    description: 'Lead generation for contractors, roofers, remodelers, landscapers and pool installers in NJ and NYC: video of your real work, local ads and follow-up that books estimates.',
     h1: 'Marketing for contractors and home service businesses',
-    intro: 'We build lead-generation systems for contractors, roofers, remodelers, landscapers and other home service businesses in New Jersey and New York City. Homeowners hire the company they trust, so the system starts with video of your real work and crew, then uses local ads and fast follow-up to book estimates.',
+    intro: 'We build lead-generation systems for contractors, roofers, remodelers, landscapers, pool installers and other home service businesses in New Jersey and New York City. Homeowners hire the company they trust, so the system starts with video of your real work and crew, then uses local ads and fast follow-up to book estimates.',
     sections: [
       {
         h2: 'The problem most contractors describe to us',
@@ -225,7 +225,7 @@ export const PAGES: Page[] = [
     ],
     faqs: [
       { q: 'Are the leads exclusive to my business?', a: 'Yes. The leads come from your own ads, pages and videos and go into your own CRM. They are not sold to anyone else.' },
-      { q: 'Which trades do you work with?', a: 'General contractors, roofing, remodeling, landscaping and other home services, along with HVAC, plumbing and electrical companies.' },
+      { q: 'Which trades do you work with?', a: 'General contractors, remodeling, roofing, landscaping, pool installation and other home services, along with HVAC, plumbing and electrical companies.' },
       { q: 'How big does my company need to be?', a: 'We work with businesses doing about $250K or more in annual revenue, that can commit to a 90-day build.' },
     ],
     related: ['/hvac-plumbing-electrical-marketing', '/video-marketing', '/lead-generation', '/north-jersey-marketing-agency'],
@@ -324,9 +324,9 @@ export const PAGES: Page[] = [
     nav: 'North Jersey',
     areas: NORTH,
     title: 'North Jersey Marketing Agency for Local Service Businesses',
-    description: 'Marketing for contractors and dental practices in Bergen, Hudson, Essex, Passaic, Morris, Union, Sussex and Warren counties. Video, ads and follow-up from one team.',
-    h1: 'Marketing agency for contractors and dental practices in North Jersey',
-    intro: 'Growth Lab Media works with contractors and dental practices across North Jersey: Bergen, Hudson, Essex, Passaic, Morris, Union, Sussex and Warren counties. We build one system that covers video, ads, lead capture and follow-up, and we come to you for the shoot.',
+    description: 'Marketing for local service businesses in Bergen, Hudson, Essex, Passaic, Morris, Union, Sussex and Warren counties. Video, ads and follow-up from one team.',
+    h1: 'Marketing agency for local service businesses in North Jersey',
+    intro: 'Growth Lab Media works with local service businesses across North Jersey: Bergen, Hudson, Essex, Passaic, Morris, Union, Sussex and Warren counties. We build one system that covers video, ads, lead capture and follow-up, and we come to you for the shoot.',
     sections: [
       {
         h2: 'Where we work in North Jersey',
@@ -347,7 +347,7 @@ export const PAGES: Page[] = [
     faqs: [
       { q: 'Do you come to our location?', a: 'Yes. We are based in Staten Island and film on location at your business anywhere in North Jersey.' },
       { q: 'Which North Jersey counties do you serve?', a: 'Bergen, Hudson, Essex, Passaic, Morris, Union, Sussex and Warren counties.' },
-      { q: 'What kinds of businesses do you work with?', a: 'Mainly contractors and home service companies (remodeling, roofing, HVAC, plumbing, electrical, landscaping) and dental practices.' },
+      { q: 'What kinds of businesses do you work with?', a: 'Local service businesses: contractors, HVAC, plumbing and electrical companies, roofers, landscapers, pool installers, auto shops and dental practices, and similar.' },
     ],
     related: ['/central-jersey-marketing-agency', '/nyc-marketing-agency', '/marketing-for-contractors', '/lead-generation'],
   },
@@ -357,9 +357,9 @@ export const PAGES: Page[] = [
     nav: 'Central Jersey',
     areas: CENTRAL,
     title: 'Central Jersey Marketing Agency for Local Service Businesses',
-    description: 'Marketing for contractors and dental practices in Middlesex, Monmouth, Somerset, Hunterdon and Mercer counties. Video, local ads and follow-up from one team.',
-    h1: 'Marketing agency for contractors and dental practices in Central Jersey',
-    intro: 'Growth Lab Media works with contractors and dental practices across Central Jersey: Middlesex, Monmouth, Somerset, Hunterdon and Mercer counties. One team handles your video, ads, lead capture and follow-up, built as a single system over 90 days.',
+    description: 'Marketing for local service businesses in Middlesex, Monmouth, Somerset, Hunterdon and Mercer counties. Video, local ads and follow-up from one team.',
+    h1: 'Marketing agency for local service businesses in Central Jersey',
+    intro: 'Growth Lab Media works with local service businesses across Central Jersey: Middlesex, Monmouth, Somerset, Hunterdon and Mercer counties. One team handles your video, ads, lead capture and follow-up, built as a single system over 90 days.',
     sections: [
       {
         h2: 'Where we work in Central Jersey',
@@ -390,9 +390,9 @@ export const PAGES: Page[] = [
     nav: 'Staten Island, Brooklyn & Manhattan',
     areas: NYC,
     title: 'Marketing Agency in Staten Island, Brooklyn & Manhattan',
-    description: 'Staten Island-based marketing agency for contractors and dental practices in Staten Island, Brooklyn and Manhattan. Video, ads, CRM and follow-up from one team.',
-    h1: 'Marketing agency for contractors and dental practices in Staten Island, Brooklyn and Manhattan',
-    intro: 'Growth Lab Media is based in Staten Island and works with contractors and dental practices in Staten Island, Brooklyn and Manhattan. We build one system for video, ads, lead capture and follow-up, so you have a single team accountable for bringing in appointments.',
+    description: 'Staten Island-based marketing agency for local service businesses in Staten Island, Brooklyn and Manhattan. Video, ads, CRM and follow-up from one team.',
+    h1: 'Marketing agency for local service businesses in Staten Island, Brooklyn and Manhattan',
+    intro: 'Growth Lab Media is based in Staten Island and works with local service businesses in Staten Island, Brooklyn and Manhattan. We build one system for video, ads, lead capture and follow-up, so you have a single team accountable for bringing in appointments.',
     sections: [
       {
         h2: 'Where we work in New York City',
@@ -538,7 +538,7 @@ export const PAGES: Page[] = [
     title: 'How Local Service Businesses Get More Leads: A Plain Guide',
     description: 'Straight answers for local service business owners: how to get more leads, agency versus separate vendors, how long marketing takes and what to ask before hiring.',
     h1: 'How local service businesses get more leads: straight answers',
-    intro: 'This guide answers the questions local service business owners ask us most, in plain words. It is written by Growth Lab Media, a marketing agency for contractors and dental practices in New Jersey and New York City, and reflects how we work and what we see with clients.',
+    intro: 'This guide answers the questions local service business owners ask us most, in plain words. It is written by Growth Lab Media, a marketing agency for local service businesses in New Jersey and New York City, and reflects how we work and what we see with clients.',
     sections: [
       {
         h2: 'How does a local service business get more leads?',
@@ -576,11 +576,11 @@ export const PAGES: Page[] = [
       },
       {
         h2: 'Is my business big enough to hire a marketing agency?',
-        body: ['A full system makes sense once the business is established and can handle more work. We work with contractors and dental practices doing about $250K or more a year. Below that, the better investment is usually getting the basics right: a complete Google Business Profile, asking every happy customer for a review, and replying to every enquiry the same day.'],
+        body: ['A full system makes sense once the business is established and can handle more work. We work with local service businesses doing about $250K or more a year. Below that, the better investment is usually getting the basics right: a complete Google Business Profile, asking every happy customer for a review, and replying to every enquiry the same day.'],
       },
     ],
     faqs: [
-      { q: 'What is the Local Growth Engine™?', a: 'It is Growth Lab Media’s system for contractors and dental practices. It has four stages run by one team: Attract (video and brand), Convert (ads and landing pages), Close (CRM, follow-up and appointment setting) and Scale (analytics and expansion).' },
+      { q: 'What is the Local Growth Engine™?', a: 'It is Growth Lab Media’s system for local service businesses. It has four stages run by one team: Attract (video and brand), Convert (ads and landing pages), Close (CRM, follow-up and appointment setting) and Scale (analytics and expansion).' },
       { q: 'How much does local business marketing cost?', a: 'It depends on your market, competition and goals. Owners who piece it together from separate vendors typically spend $5,500 or more a month across video, ads and automation. We scope each system individually during a free Growth Audit.' },
       { q: 'Where does Growth Lab Media work?', a: 'North and Central New Jersey, Staten Island, Brooklyn and Manhattan. The agency is based in Staten Island, New York.' },
     ],
