@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 
 const Comparison: React.FC = () => {
   return (
-    <section className="bg-white py-24">
+    <section className="bg-white py-16 md:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-6">
@@ -48,9 +48,9 @@ const Comparison: React.FC = () => {
              {/* Shine effect */}
              <div className="absolute top-0 right-0 -mr-16 -mt-16 w-32 h-32 bg-brand-purple blur-3xl opacity-20"></div>
 
-            <h3 className="text-2xl font-bold text-white mb-8 border-b border-white/20 pb-4 flex items-center">
+            <h3 className="text-2xl font-bold text-white mb-8 border-b border-white/20 pb-4 flex flex-col-reverse items-start gap-3 sm:flex-row sm:items-center sm:justify-between">
               The Local Growth Engine Approach
-              <span className="ml-auto text-xs bg-brand-purple px-2 py-1 rounded text-white">RECOMMENDED</span>
+              <span className="text-xs bg-brand-purple px-2 py-1 rounded text-white whitespace-nowrap">RECOMMENDED</span>
             </h3>
             <ul className="space-y-4">
               {[

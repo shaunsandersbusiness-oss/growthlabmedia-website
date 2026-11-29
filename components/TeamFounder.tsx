@@ -36,7 +36,7 @@ const TeamFounder: React.FC = () => {
             <div className="aspect-[3/4] bg-gray-800 rounded-2xl overflow-hidden relative group">
                <img 
                  src="https://storage.googleapis.com/msgsndr/9JxHvirqS8ttZxDOicHh/media/680bfb2040c74f068df89fd9.jpeg" 
-                 alt="Shaun Sanders - Founder" 
+                 alt="Shaun Sanders, founder of Growth Lab Media" loading="lazy" decoding="async" 
                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
                />
                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6">

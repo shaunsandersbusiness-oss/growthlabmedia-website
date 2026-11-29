@@ -8,7 +8,7 @@ const FAQ: React.FC = () => {
   const faqs = HOME_FAQS;
 
   return (
-    <section id="faq" className="bg-white py-24">
+    <section id="faq" className="bg-white py-16 md:py-24">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-3xl md:text-4xl font-bold text-brand-black text-center mb-12">
           Everything You're Wondering
@@ -18,6 +18,7 @@ const FAQ: React.FC = () => {
           {faqs.map((faq, index) => (
             <div key={index} className="border border-gray-200 rounded-lg overflow-hidden">
               <button
+                aria-expanded={openIndex === index}
                 className="w-full flex justify-between items-center p-6 text-left bg-gray-50 hover:bg-gray-100 transition-colors focus:outline-none"
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
               >

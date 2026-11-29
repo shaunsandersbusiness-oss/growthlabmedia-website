@@ -3,14 +3,14 @@ import { Video, BarChart2, Cpu } from 'lucide-react';
 
 const Problem: React.FC = () => {
   return (
-    <section className="bg-white text-brand-black py-24">
+    <section className="bg-white text-brand-black py-16 md:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-brand-black">
+        <div className="text-center mb-10 md:mb-16">
+          <h2 className="text-3xl md:text-5xl font-bold mb-4 md:mb-6 text-brand-black">
             Tired of Piecing Together Your Marketing?
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Stop hiring three vendors who don't talk to each other. The Local Growth Engine™ handles attraction, conversion, closing, and scaling — one system, one team, one result.
+            Most owners end up managing three separate vendors. Each one does their piece. Nobody owns the result.
           </p>
         </div>
 
@@ -19,7 +19,7 @@ const Problem: React.FC = () => {
           <div className="hidden md:block absolute top-12 left-[16%] right-[16%] h-0.5 border-t-2 border-dashed border-gray-200 -z-0"></div>
 
           {/* Problem 1 */}
-          <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 relative z-10 group">
+          <div className="bg-gray-50 p-6 md:p-8 rounded-2xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 relative z-10 group">
             <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-sm mb-6 mx-auto group-hover:scale-110 transition-transform">
               <Video className="w-8 h-8 text-gray-400 group-hover:text-red-500 transition-colors" />
             </div>
@@ -39,7 +39,7 @@ const Problem: React.FC = () => {
           </div>
 
           {/* Problem 2 */}
-          <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 relative z-10 group">
+          <div className="bg-gray-50 p-6 md:p-8 rounded-2xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 relative z-10 group">
             <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-sm mb-6 mx-auto group-hover:scale-110 transition-transform">
               <BarChart2 className="w-8 h-8 text-gray-400 group-hover:text-red-500 transition-colors" />
             </div>
@@ -59,7 +59,7 @@ const Problem: React.FC = () => {
           </div>
 
           {/* Problem 3 */}
-          <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 relative z-10 group">
+          <div className="bg-gray-50 p-6 md:p-8 rounded-2xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 relative z-10 group">
             <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-sm mb-6 mx-auto group-hover:scale-110 transition-transform">
               <Cpu className="w-8 h-8 text-gray-400 group-hover:text-red-500 transition-colors" />
             </div>

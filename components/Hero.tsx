@@ -61,7 +61,7 @@ const Hero: React.FC = () => {
 
             <p className="text-xl md:text-2xl text-brand-silver font-light leading-relaxed max-w-2xl">
               From <span className="text-white font-medium">Invisible</span> to <span className="text-white font-medium">Inevitable</span>. 
-              We Build Complete Growth Systems for Service Business Owners from Saddle River to Staten Island.
+              We build complete lead-generation systems for local service businesses in New Jersey and New York City.
             </p>
 
             <p className="text-base md:text-lg text-gray-400 max-w-xl">
@@ -71,17 +71,17 @@ const Hero: React.FC = () => {
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Link 
                 to="/book"
-                className="inline-flex items-center justify-center px-8 py-4 bg-brand-purple hover:bg-brand-purpleLight text-white rounded-lg font-bold text-lg transition-all shadow-[0_4px_20px_rgba(124,58,237,0.4)] hover:shadow-[0_6px_25px_rgba(124,58,237,0.6)] group"
+                className="inline-flex items-center justify-center whitespace-nowrap px-7 py-4 bg-brand-purple hover:bg-brand-purpleLight text-white rounded-lg font-bold text-lg transition-all shadow-[0_4px_20px_rgba(124,58,237,0.4)] hover:shadow-[0_6px_25px_rgba(124,58,237,0.6)] group"
               >
-                See The Local Growth Engine
+                Book Your Free Growth Audit
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
-              <Link 
-                to="/book" 
-                className="inline-flex items-center justify-center px-8 py-4 border border-white hover:bg-white/5 text-white rounded-lg font-semibold text-lg transition-all"
+              <a 
+                href="#system" 
+                className="inline-flex items-center justify-center whitespace-nowrap px-7 py-4 border border-white/40 hover:border-white hover:bg-white/5 text-white rounded-lg font-semibold text-lg transition-all"
               >
-                Book Your Growth Audit
-              </Link>
+                See How It Works
+              </a>
             </div>
 
             {/* Mobile-only Growth Animation */}

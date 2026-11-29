@@ -21,7 +21,7 @@ const Results: React.FC = () => {
   ];
 
   return (
-    <section id="results" className="bg-white py-24">
+    <section id="results" className="bg-white py-16 md:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-green-500/10 text-green-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide mb-4 border border-green-500/20">
