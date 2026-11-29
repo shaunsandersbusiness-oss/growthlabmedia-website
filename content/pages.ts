@@ -69,7 +69,7 @@ export const PAGES: Page[] = [
     kind: 'service',
     nav: 'Facebook & Instagram ads',
     title: 'Facebook & Instagram Ads for Local Businesses | NJ & NYC',
-    description: 'Paid ads for local service businesses, built around real video of your business and a landing page and follow-up system that turn clicks into booked appointments.',
+    description: 'Paid ads for contractors and dental practices, built around real video of your business and a landing page and follow-up system that turn clicks into booked appointments.',
     h1: 'Facebook and Instagram ads for contractors and dental practices',
     intro: 'We run paid ad campaigns on Facebook and Instagram for contractors and dental practices in New Jersey and New York City. The ads use video of your actual business, send people to a page built for that offer, and feed a follow-up system so enquiries get answered.',
     sections: [
@@ -214,7 +214,7 @@ export const PAGES: Page[] = [
     faqs: [
       { q: 'Are the leads exclusive to my business?', a: 'Yes. The leads come from your own ads, pages and videos and go into your own CRM. They are not sold to anyone else.' },
       { q: 'Which trades do you work with?', a: 'General contractors, roofing, remodeling, landscaping and other home services, along with HVAC, plumbing and electrical companies.' },
-      { q: 'How big does my company need to be?', a: 'We work with businesses doing about $250K or more in annual revenue, or at least $20K a month, that can commit to a 90-day build.' },
+      { q: 'How big does my company need to be?', a: 'We work with businesses doing about $250K or more in annual revenue, that can commit to a 90-day build.' },
     ],
     related: ['/hvac-plumbing-electrical-marketing', '/video-marketing', '/lead-generation', '/north-jersey-marketing-agency'],
   },
@@ -308,8 +308,8 @@ export const PAGES: Page[] = [
     nav: 'North Jersey',
     areas: NORTH,
     title: 'North Jersey Marketing Agency for Local Service Businesses',
-    description: 'Marketing agency for local service businesses in Bergen, Hudson, Essex, Passaic, Morris, Union, Sussex and Warren counties. Video, ads and follow-up from one team.',
-    h1: 'Marketing agency for local service businesses in North Jersey',
+    description: 'Marketing for contractors and dental practices in Bergen, Hudson, Essex, Passaic, Morris, Union, Sussex and Warren counties. Video, ads and follow-up from one team.',
+    h1: 'Marketing agency for contractors and dental practices in North Jersey',
     intro: 'Growth Lab Media works with contractors and dental practices across North Jersey: Bergen, Hudson, Essex, Passaic, Morris, Union, Sussex and Warren counties. We build one system that covers video, ads, lead capture and follow-up, and we come to you for the shoot.',
     sections: [
       {
@@ -341,8 +341,8 @@ export const PAGES: Page[] = [
     nav: 'Central Jersey',
     areas: CENTRAL,
     title: 'Central Jersey Marketing Agency for Local Service Businesses',
-    description: 'Marketing agency for local service businesses in Middlesex, Monmouth, Somerset, Hunterdon and Mercer counties. Video, local ads and follow-up from one team.',
-    h1: 'Marketing agency for local service businesses in Central Jersey',
+    description: 'Marketing for contractors and dental practices in Middlesex, Monmouth, Somerset, Hunterdon and Mercer counties. Video, local ads and follow-up from one team.',
+    h1: 'Marketing agency for contractors and dental practices in Central Jersey',
     intro: 'Growth Lab Media works with contractors and dental practices across Central Jersey: Middlesex, Monmouth, Somerset, Hunterdon and Mercer counties. One team handles your video, ads, lead capture and follow-up, built as a single system over 90 days.',
     sections: [
       {
@@ -374,8 +374,8 @@ export const PAGES: Page[] = [
     nav: 'Staten Island, Brooklyn & Manhattan',
     areas: NYC,
     title: 'Marketing Agency in Staten Island, Brooklyn & Manhattan',
-    description: 'Staten Island-based marketing agency for local service businesses in Staten Island, Brooklyn and Manhattan. Video, ads, CRM and follow-up from one team.',
-    h1: 'Marketing agency for local service businesses in Staten Island, Brooklyn and Manhattan',
+    description: 'Staten Island-based marketing agency for contractors and dental practices in Staten Island, Brooklyn and Manhattan. Video, ads, CRM and follow-up from one team.',
+    h1: 'Marketing agency for contractors and dental practices in Staten Island, Brooklyn and Manhattan',
     intro: 'Growth Lab Media is based in Staten Island and works with contractors and dental practices in Staten Island, Brooklyn and Manhattan. We build one system for video, ads, lead capture and follow-up, so you have a single team accountable for bringing in appointments.',
     sections: [
       {
@@ -448,11 +448,11 @@ export const PAGES: Page[] = [
       },
       {
         h2: 'Is my business big enough to hire a marketing agency?',
-        body: ['A full system makes sense once the business is established and can handle more work. We work with contractors and dental practices doing about $250K or more a year, or at least $20K a month. Below that, the better investment is usually getting the basics right: a complete Google Business Profile, asking every happy customer for a review, and replying to every enquiry the same day.'],
+        body: ['A full system makes sense once the business is established and can handle more work. We work with contractors and dental practices doing about $250K or more a year. Below that, the better investment is usually getting the basics right: a complete Google Business Profile, asking every happy customer for a review, and replying to every enquiry the same day.'],
       },
     ],
     faqs: [
-      { q: 'What is the Local Growth Engine™?', a: 'It is Growth Lab Media’s system for local service businesses. It has four stages run by one team: Attract (video and brand), Convert (ads and landing pages), Close (CRM, follow-up and appointment setting) and Scale (analytics and expansion).' },
+      { q: 'What is the Local Growth Engine™?', a: 'It is Growth Lab Media’s system for contractors and dental practices. It has four stages run by one team: Attract (video and brand), Convert (ads and landing pages), Close (CRM, follow-up and appointment setting) and Scale (analytics and expansion).' },
       { q: 'How much does local business marketing cost?', a: 'It depends on your market, competition and goals. Owners who piece it together from separate vendors typically spend $5,500 or more a month across video, ads and automation. We scope each system individually during a free Growth Audit.' },
       { q: 'Where does Growth Lab Media work?', a: 'North and Central New Jersey, Staten Island, Brooklyn and Manhattan. The agency is based in Staten Island, New York.' },
     ],

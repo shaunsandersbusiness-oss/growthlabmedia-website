@@ -27,7 +27,7 @@ const Audience: React.FC = () => {
                 "You run a contracting or home service company (remodeling, roofing, HVAC, plumbing, electrical, landscaping) or a dental practice",
                 "You want a calendar you can plan around, not feast-or-famine months",
                 "You're in North or Central New Jersey, Staten Island, Brooklyn or Manhattan",
-                "You're doing $250K+ a year (or at least $20K a month)",
+                "You're doing $250K or more a year",
                 "You can take on more jobs or more patients right now",
                 "You can commit to 90 days. It takes that long to build properly"
               ].map((item, i) => (

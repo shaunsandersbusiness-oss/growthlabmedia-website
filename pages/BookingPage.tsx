@@ -61,7 +61,7 @@ const BookingPage: React.FC = () => {
                 {[
                   "Full audit of your current marketing — ads, content, CRM, and follow-up",
                   "Custom competitor analysis for your specific service area",
-                  "A clear roadmap showing the 4 stages mapped to your business",
+                  "A clear plan showing what we would build for your business, stage by stage",
                   "No pressure, no contracts — just clarity on what's possible"
                 ].map((item, i) => (
                   <li key={i} className="flex items-start">
@@ -113,7 +113,7 @@ const BookingPage: React.FC = () => {
                     "Review how you get work today",
                     "Find where leads are being lost",
                     "See the complete system for your trade or practice",
-                    "Get a clear roadmap (no pressure)"
+                    "Leave with a clear plan (no pressure)"
                   ].map((item, i) => (
                     <li key={i} className="flex items-center text-sm text-gray-300">
                       <CheckCircle2 className="w-4 h-4 text-green-500 mr-2 flex-shrink-0" />

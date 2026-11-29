@@ -17,7 +17,7 @@ const Footer: React.FC = () => {
               From invisible to inevitable.
             </p>
             <a href="https://www.instagram.com/_shaunsanders/" target="_blank" rel="noreferrer" className="text-xs text-brand-purpleLight mt-2 block hover:text-white transition-colors">
-              Free weekly breakdowns on systematic growth → Follow @growthlabmedia
+              Free weekly tips on getting more local customers → Follow @_shaunsanders
             </a>
           </div>
           

@@ -25,7 +25,7 @@ const SystemExplained: React.FC = () => {
       id: 3,
       title: "CLOSE",
       icon: <Handshake className="w-8 h-8 text-white" />,
-      desc: "Every enquiry gets a text and an email back within minutes, day or night, with a link to book. Nothing sits in an inbox while you're on a job or with a patient.",
+      desc: "Every enquiry gets an automatic text and email reply with a link to book, day or night. Nothing sits in an inbox while you're on a job or with a patient.",
       result: "Fewer lost leads, and people arrive already sold on you",
       outputs: "Instant Follow-up • Online Booking • Lead Tracking"
     },

@@ -16,7 +16,7 @@ const Results: React.FC = () => {
       quote: "Generated qualified leads from two different audiences — mobile home park owners and investors. Created conversations we couldn't have started on our own.",
       attribution: "— Private Investment Group",
       stat: "2 Audiences",
-      statLabel: "One System"
+      statLabel: "One Campaign"
     }
   ];
 
@@ -25,10 +25,10 @@ const Results: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-green-500/10 text-green-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide mb-4 border border-green-500/20">
-            <Check className="w-3 h-3" /> Results Verified
+            <Check className="w-3 h-3" /> In our clients' words
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-6">
-            Real Results from Real Businesses
+            What Clients Have Seen
           </h2>
         </div>
 

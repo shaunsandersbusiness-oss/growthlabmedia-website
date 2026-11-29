@@ -56,7 +56,7 @@ const Comparison: React.FC = () => {
               {[
                 "One team does the video, the ads and the follow-up",
                 "Built to work together from day one",
-                "Every enquiry gets a reply within minutes",
+                "Every enquiry gets an automatic reply",
                 "You see leads, bookings and cost every month",
                 "One number to call when something's off",
                 "Gets better each month it runs",
