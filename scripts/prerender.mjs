@@ -69,6 +69,8 @@ ${group('area', 'Areas served')}
 
 ${group('guide', 'Guides')}
 
+${group('case', 'Case studies')}
+
 ## Frequently asked questions
 
 ${HOME_FAQS.map(f => `### ${f.q}\n${f.a}`).join('\n\n')}

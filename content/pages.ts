@@ -8,7 +8,7 @@
 
 export type Page = {
   path: string;
-  kind: 'service' | 'industry' | 'area' | 'guide';
+  kind: 'service' | 'industry' | 'area' | 'guide' | 'case';
   nav: string; // short name used in links
   title: string; // browser tab and search result title (aim for under 60 characters)
   description: string; // search result description (aim for under 160 characters)
@@ -18,6 +18,8 @@ export type Page = {
   faqs: { q: string; a: string }[];
   related: string[];
   areas?: string[]; // only for area pages
+  stats?: { before: string; after: string; label: string }[]; // only for case studies: the measured numbers
+  statsNote?: string; // where the numbers come from and what periods they cover
 };
 
 const NORTH = ['Bergen County, NJ', 'Hudson County, NJ', 'Essex County, NJ', 'Passaic County, NJ', 'Morris County, NJ', 'Union County, NJ', 'Sussex County, NJ', 'Warren County, NJ'];
@@ -400,6 +402,52 @@ export const PAGES: Page[] = [
       { q: 'Can we meet in person?', a: 'Yes. We film on location at your business, and the first step is a free 45-minute Local Growth Audit call.' },
     ],
     related: ['/north-jersey-marketing-agency', '/central-jersey-marketing-agency', '/dental-practice-marketing', '/video-marketing'],
+  },
+
+  // ------------------------------------------------------------------ case studies
+  // Only numbers we can show a source for. Say what was measured, over what period, and what it does NOT show.
+  {
+    path: '/case-studies/aker',
+    kind: 'case',
+    nav: 'Aker: from invisible to on the radar',
+    title: 'Aker Case Study: 61 to 17,378 Instagram Views | Growth Lab Media',
+    description: 'How Aker went from 61 Instagram views to 17,378 in 30 days, reaching 12,913 people, by building brand awareness with short video before running ads.',
+    h1: 'Aker: from 61 Instagram views to 17,378 in 30 days',
+    intro: 'Before we started, almost nobody was seeing Aker online. Thirty days of short video later, 12,913 people had. This is the first stage of the Local Growth Engine™: people need to know who you are before ads can work.',
+    stats: [
+      { label: 'Views', before: '61', after: '17,378' },
+      { label: 'People reached', before: '5', after: '12,913' },
+      { label: 'Views on Reels', before: '12', after: '17K' },
+      { label: 'Views from followers', before: '7', after: '6,389' },
+    ],
+    statsNote: 'From Aker’s Instagram dashboard. Before: August 24 to September 10. After: the 30 days from October 23 to November 21.',
+    sections: [
+      {
+        h2: 'Where they started: invisible',
+        body: ['In late August and early September, Aker’s Instagram had 61 views in total, from 5 people. Most of that came from ordinary posts. Short video had produced 12 views. Whatever the quality of the work, almost nobody was seeing it.'],
+      },
+      {
+        h2: 'What changed',
+        body: [
+          'We started with the Attract stage: short video. Reels went from 12 views to about 17,000, and they account for nearly all of the growth. Posts and stories grew too, to 423 and 351 views.',
+          'In the 30 days to November 21, Aker’s content was seen 17,378 times by 12,913 people.',
+        ],
+      },
+      {
+        h2: 'Why awareness comes first',
+        body: ['Before you run ads, people need to know who you are. An ad from a business someone has already seen a few times gets a very different response from an ad by a stranger. Building that recognition first is what makes the later stages, ads and follow-up, cheaper and more effective.'],
+      },
+      {
+        h2: 'What these numbers do and don’t show',
+        body: ['These are views and people reached, not leads or sales. They show that Aker went from unseen to seen by thousands of people in a month. Turning that attention into enquiries and booked work is the job of the next stages.'],
+      },
+    ],
+    faqs: [
+      { q: 'How long did this take?', a: 'The “after” numbers cover 30 days, from October 23 to November 21. The “before” numbers cover August 24 to September 10.' },
+      { q: 'Were these results from paid ads?', a: 'This case study is about brand awareness from short video. We build awareness first because ads work better once people already recognise the business.' },
+      { q: 'Does awareness turn into customers?', a: 'On its own, no. Views are the first stage. The system then uses ads, landing pages and automatic follow-up to turn that attention into booked appointments.' },
+    ],
+    related: ['/video-marketing', '/lead-generation', '/local-business-marketing-guide', '/marketing-for-contractors'],
   },
 
   // ------------------------------------------------------------------ guide

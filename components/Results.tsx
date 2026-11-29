@@ -1,4 +1,5 @@
 import React from 'react';
+import { PAGES } from '../content/pages';
 import { Check } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -57,6 +58,16 @@ const Results: React.FC = () => {
                  </div>
               </div>
             </div>
+          ))}
+        </div>
+
+        {/* Case studies */}
+        <div className="max-w-5xl mx-auto mt-8 grid gap-4">
+          {PAGES.filter(p => p.kind === 'case').map(p => (
+            <Link key={p.path} to={p.path} className="group flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-brand-purple/30 bg-brand-purple/5 hover:bg-brand-purple/10 px-6 py-5 transition-colors">
+              <span><span className="block text-xs uppercase tracking-wider font-bold text-brand-purple mb-1">Case study</span><span className="font-bold text-brand-black text-lg">{p.h1}</span></span>
+              <span className="text-brand-purple font-semibold whitespace-nowrap">Read it →</span>
+            </Link>
           ))}
         </div>
 

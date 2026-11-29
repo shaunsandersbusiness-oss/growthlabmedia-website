@@ -38,7 +38,7 @@ export function headFor(pathname: string) {
     graph.push(faqLd(page.faqs));
     if (page.kind === 'service' || page.kind === 'industry' || page.kind === 'area')
       graph.push({ '@type': 'Service', name: page.h1, description: page.description, url: abs(page.path), provider: { '@id': ORG_ID }, areaServed: (page.areas || SITE.areas).map(name => ({ '@type': 'AdministrativeArea', name })) });
-    if (page.kind === 'guide')
+    if (page.kind === 'guide' || page.kind === 'case')
       graph.push({ '@type': 'Article', headline: page.h1, description: page.description, url: abs(page.path), author: { '@type': 'Person', name: SITE.founder }, publisher: { '@id': ORG_ID } });
   }
   return { title, description, canonical, known, jsonLd: { '@context': 'https://schema.org', '@graph': graph } };

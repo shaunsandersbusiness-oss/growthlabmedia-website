@@ -5,7 +5,7 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { PAGES, type Page } from '../content/pages';
 
-const KIND: Record<Page['kind'], string> = { service: 'Services', industry: 'Who we help', area: 'Areas we serve', guide: 'Guides' };
+const KIND: Record<Page['kind'], string> = { service: 'Services', industry: 'Who we help', area: 'Areas we serve', guide: 'Guides', case: 'Case studies' };
 
 // One template for every service, industry, area and guide page. The words come from content/pages.ts.
 const ContentPage: React.FC<{ page: Page }> = ({ page }) => {
@@ -29,6 +29,23 @@ const ContentPage: React.FC<{ page: Page }> = ({ page }) => {
             </div>
           </div>
         </header>
+
+        {page.stats && (
+          <section aria-label="Results" className="bg-white text-brand-black border-b border-gray-200">
+            <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+              <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                {page.stats.map(s => (
+                  <div key={s.label} className="rounded-2xl border border-gray-200 bg-gray-50 p-5 text-center">
+                    <div className="text-xs uppercase tracking-wider text-gray-500 font-semibold mb-3">{s.label}</div>
+                    <div className="text-sm text-gray-500">Before: {s.before}</div>
+                    <div className="text-3xl md:text-4xl font-bold text-brand-purple leading-tight">{s.after}</div>
+                  </div>
+                ))}
+              </div>
+              {page.statsNote && <p className="text-xs text-gray-500 text-center mt-5">{page.statsNote}</p>}
+            </div>
+          </section>
+        )}
 
         <article className="max-w-3xl mx-auto px-4 sm:px-6 py-16 space-y-14">
           {page.sections.map(s => (

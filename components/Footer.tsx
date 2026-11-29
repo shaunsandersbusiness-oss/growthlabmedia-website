@@ -40,6 +40,9 @@ const Footer: React.FC = () => {
                 {PAGES.filter(p => p.kind === kind).map(p => (
                   <li key={p.path}><Link to={p.path} className="text-brand-silver hover:text-white transition-colors">{p.nav}</Link></li>
                 ))}
+                {kind === 'guide' && PAGES.filter(p => p.kind === 'case').map(p => (
+                  <li key={p.path}><Link to={p.path} className="text-brand-silver hover:text-white transition-colors">Case study: {p.nav.split(':')[0]}</Link></li>
+                ))}
                 {kind === 'guide' && <li><Link to="/book" className="text-brand-silver hover:text-white transition-colors">Free Local Growth Audit</Link></li>}
               </ul>
             </div>
