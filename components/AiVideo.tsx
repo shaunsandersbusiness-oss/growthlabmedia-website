@@ -1,11 +1,12 @@
 import React from 'react';
-import { Camera, Sparkles, MessageSquareReply } from 'lucide-react';
+import { Users, Sparkles, CalendarCheck } from 'lucide-react';
 
-// What "AI video marketing" means, in the owner's terms: what they get, not how the tools work.
+// What "AI video marketing" means here, in Shaun's words: we use AI to understand a client's customers, and use that
+// to create websites, content and ads that convert into booked appointments. Do not add other claims about how AI is used.
 const POINTS = [
-  { icon: <Camera className="w-7 h-7" />, title: 'Real video of you. AI does the busywork.', body: 'We film you, your crew or your team at your business. AI helps us edit faster and turn one shoot into many short videos and ad versions, so you are in front of local people every week without filming every week.' },
-  { icon: <Sparkles className="w-7 h-7" />, title: 'Found when people ask AI who to call.', body: 'More people now ask ChatGPT, Google’s AI answers and other assistants for a contractor, a mechanic or a dentist near them. We build your website and content so those tools can read it and recommend you. One of our dental clients is already getting enquiries this way.' },
-  { icon: <MessageSquareReply className="w-7 h-7" />, title: 'No lead left waiting.', body: 'Every enquiry gets an automatic text and email reply with a way to book, including outside office hours, so nothing sits in an inbox while you are on a job or with a customer.' },
+  { icon: <Users className="w-7 h-7" />, title: 'It starts with your customers.', body: 'We use AI to understand the people you want more of: what they are looking for, what they ask before they call, and what makes them choose one business over another.' },
+  { icon: <Sparkles className="w-7 h-7" />, title: 'Everything is built from that.', body: 'Your website, your content and your ads are created around what we learn, so they speak to those customers directly instead of sounding like every other business in town.' },
+  { icon: <CalendarCheck className="w-7 h-7" />, title: 'The goal is a booked appointment.', body: 'Not views, not clicks. Each piece is made to move someone from seeing you to getting in touch to booking a time on your calendar.' },
 ];
 
 const AiVideo: React.FC = () => (
@@ -14,7 +15,7 @@ const AiVideo: React.FC = () => (
       <div className="text-center mb-12">
         <span className="inline-block text-xs uppercase tracking-wider font-bold text-brand-purpleLight border border-brand-purple/40 rounded-full px-3 py-1 mb-4">Local AI video marketing agency</span>
         <h2 className="text-3xl md:text-5xl font-bold mb-4">What “AI Video Marketing” Means for You</h2>
-        <p className="text-lg md:text-xl text-brand-silver max-w-3xl mx-auto">You don’t need to learn any of it. Here is what it changes for your business.</p>
+        <p className="text-lg md:text-xl text-brand-silver max-w-3xl mx-auto">We use AI to understand your customers, then build what gets them to book.</p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {POINTS.map(p => (
@@ -25,7 +26,7 @@ const AiVideo: React.FC = () => (
           </div>
         ))}
       </div>
-      <p className="text-center text-brand-silver mt-10 max-w-2xl mx-auto">The video is still you. People hire the contractor, the dentist or the shop they have seen and trust. AI helps us make more of it, faster, and get it in front of the right people.</p>
+      <p className="text-center text-brand-silver mt-10 max-w-2xl mx-auto">You don’t have to learn or manage any of it. You see the result: more of the right people booking.</p>
     </div>
   </section>
 );

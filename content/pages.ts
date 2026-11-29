@@ -52,10 +52,7 @@ export const PAGES: Page[] = [
       },
       {
         h2: 'Where AI comes in',
-        body: [
-          'The video is real: you, your team and your work, filmed at your business. AI is what lets us do more with it. It helps us edit faster and turn one shoot day into many short videos and ad versions, so you stay in front of local people every week without filming every week.',
-          'It also changes how people find you. More people now ask AI assistants who to call, so we build your website and content so those tools can read it and recommend you.',
-        ],
+        body: ['We use AI to understand your customers: what they are looking for, what they ask before they call, and what makes them choose one business over another. That understanding shapes the video, the website and the ads, so they convert into booked appointments.'],
       },
       {
         h2: 'Why video on its own rarely pays for itself',
