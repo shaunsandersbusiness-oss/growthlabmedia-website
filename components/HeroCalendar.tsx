@@ -23,7 +23,7 @@ const HeroCalendar: React.FC = () => {
   useEffect(() => {
     // People who ask their device for less motion see the finished week, not the animation.
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setTick(LAST); return; }
-    const t = setInterval(() => setTick(n => (n >= LAST ? 0 : n + 1)), 900);
+    const t = setInterval(() => setTick(n => (n >= LAST ? 0 : n + 1)), 620);
     return () => clearInterval(t);
   }, []);
   const rows = WEEK.map((r, i) => ({ ...r, stage: Math.min(2, tick - i * 2) })).filter(r => r.stage >= 0);
