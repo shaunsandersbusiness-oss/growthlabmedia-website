@@ -19,6 +19,7 @@ const ContentPage: React.FC<{ page: Page }> = ({ page }) => {
             <nav aria-label="Breadcrumb" className="text-xs text-brand-silver mb-6">
               <Link to="/" className="hover:text-white">Home</Link> <span className="mx-1">/</span> <span>{KIND[page.kind]}</span> <span className="mx-1">/</span> <span className="text-white">{page.nav}</span>
             </nav>
+            {page.kind === 'case' && <span className="inline-block text-xs uppercase tracking-wider font-bold text-brand-purpleLight border border-brand-purple/40 rounded-full px-3 py-1 mb-4">Case study</span>}
             <h1 className="text-4xl md:text-5xl font-bold leading-tight tracking-tight mb-6">{page.h1}</h1>
             <p className="text-lg md:text-xl text-gray-300 leading-relaxed">{page.intro}</p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4">
@@ -30,19 +31,29 @@ const ContentPage: React.FC<{ page: Page }> = ({ page }) => {
           </div>
         </header>
 
-        {page.stats && (
-          <section aria-label="Results" className="bg-white text-brand-black border-b border-gray-200">
+        {page.kind === 'case' && page.stats && (
+          <section aria-label="Results at a glance" className="bg-white text-brand-black border-b border-gray-200">
             <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+              {page.facts && (
+                <dl className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-5 pb-8 mb-8 border-b border-gray-200">
+                  {page.facts.map(([k, v]) => (
+                    <div key={k}>
+                      <dt className="text-xs uppercase tracking-wider text-gray-500 font-semibold mb-1">{k}</dt>
+                      <dd className="font-semibold text-gray-900">{v}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                 {page.stats.map(s => (
-                  <div key={s.label} className="rounded-2xl border border-gray-200 bg-gray-50 p-5 text-center">
-                    <div className="text-xs uppercase tracking-wider text-gray-500 font-semibold mb-3">{s.label}</div>
-                    {s.before && <div className="text-sm text-gray-500">Before: {s.before}</div>}
-                    <div className="text-3xl md:text-4xl font-bold text-brand-purple leading-tight">{s.after}</div>
+                  <div key={s.label} className="rounded-2xl border border-gray-200 bg-gray-50 p-5 flex flex-col">
+                    <div className="text-3xl md:text-4xl font-bold text-brand-purple leading-none mb-2">{s.value}</div>
+                    <div className="font-semibold text-gray-900 leading-snug">{s.label}</div>
+                    <div className="text-sm text-gray-500 mt-1">{s.note}</div>
                   </div>
                 ))}
               </div>
-              {page.statsNote && <p className="text-xs text-gray-500 text-center mt-5">{page.statsNote}</p>}
+              {page.statsNote && <p className="text-xs text-gray-500 mt-5">{page.statsNote}</p>}
             </div>
           </section>
         )}

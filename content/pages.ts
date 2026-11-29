@@ -18,7 +18,10 @@ export type Page = {
   faqs: { q: string; a: string }[];
   related: string[];
   areas?: string[]; // only for area pages
-  stats?: { before?: string; after: string; label: string }[]; // only for case studies: the measured numbers
+  // Case studies only. Keep every case study to the same shape: four facts, four numbers, and the same five
+  // section headings (Where they started / What we did / The results / Why it worked / What these numbers do and don’t show).
+  facts?: [string, string][];
+  stats?: { value: string; label: string; note: string }[];
   statsNote?: string; // where the numbers come from and what periods they cover
 };
 
@@ -31,10 +34,10 @@ export const PAGES: Page[] = [
   {
     path: '/video-marketing',
     kind: 'service',
-    nav: 'Video marketing',
-    title: 'Video Marketing for Contractors & Dental Practices | NJ & NYC',
+    nav: 'AI video marketing',
+    title: 'AI Video Marketing for Contractors & Dentists | NJ & NYC',
     description: 'We plan, shoot and edit video for contractors and dental practices in NJ and NYC, then put it to work in ads and follow-up so it produces leads, not just views.',
-    h1: 'Video marketing for contractors and dental practices in New Jersey and New York City',
+    h1: 'AI video marketing for contractors and dental practices in New Jersey and New York City',
     intro: 'Growth Lab Media plans, shoots and edits video for contractors and dental practices, then uses that video in ads, landing pages and follow-up. The goal is that people in your area already know and trust you before they call.',
     sections: [
       {
@@ -45,6 +48,13 @@ export const PAGES: Page[] = [
           'A library of videos built for different jobs: introducing you, answering common customer questions, showing your work, and ads.',
           'Brand identity and messaging, so every video sounds like the same business.',
           'A plan for where each video goes: organic social, paid ads, your landing pages and your follow-up messages.',
+        ],
+      },
+      {
+        h2: 'Where AI comes in',
+        body: [
+          'The video is real: you, your team and your work, filmed at your business. AI is what lets us do more with it. It helps us edit faster and turn one shoot day into many short videos and ad versions, so you stay in front of local people every week without filming every week.',
+          'It also changes how people find you. More people now ask AI assistants who to call, so we build your website and content so those tools can read it and recommend you.',
         ],
       },
       {
@@ -287,7 +297,7 @@ export const PAGES: Page[] = [
       },
       {
         h2: 'A result from a dental practice',
-        body: ['For World Smiles NYC, we built the website, the ad campaigns and the text and email follow-up. Their lead campaign has produced 40 leads at $20.77 each and 6 qualified appointments from $830.91 in ad spend. The full numbers are in the World Smiles case study, linked below.'],
+        body: ['For World Smiles NYC, we built the website, the ad campaigns and the text and email follow-up. In under a month, their lead campaign produced 40 leads at $20.77 each and 6 qualified appointments from $830.91 in ad spend. The full numbers are in the World Smiles case study, linked below.'],
       },
       {
         h2: 'Growing the treatments you want, not just the schedule',
@@ -413,85 +423,98 @@ export const PAGES: Page[] = [
   {
     path: '/case-studies/world-smiles',
     kind: 'case',
-    nav: 'World Smiles: 40 leads at $20.77 each',
-    title: 'World Smiles Case Study: 40 Dental Leads at $20.77 Each',
-    description: 'How World Smiles NYC, a dental practice, got 40 leads at $20.77 each and 6 qualified appointments from $830.91 in ads, with a full system behind them.',
-    h1: 'World Smiles: 40 leads and 6 qualified appointments from $830.91 in ads',
-    intro: 'World Smiles NYC is a dental practice in New York City. We built them the full system: a website, ad campaigns, and a follow-up mechanism by text and email. Their lead campaign has brought in 40 leads at $20.77 each, and 6 of those became qualified appointments.',
-    stats: [
-      { label: 'Leads', after: '40' },
-      { label: 'Cost per lead', after: '$20.77' },
-      { label: 'Qualified appointments', after: '6' },
-      { label: 'Total ad spend', after: '$830.91' },
+    nav: 'World Smiles NYC',
+    title: 'World Smiles NYC Case Study: 40 Dental Leads in Under a Month',
+    description: 'How World Smiles NYC, a dental practice, got 40 leads at $20.77 each and 6 qualified appointments in under a month from $830.91 in ads.',
+    h1: 'World Smiles NYC: 40 leads and 6 qualified appointments in under a month',
+    intro: 'World Smiles NYC is a dental practice in New York City. We built them the full system: a website, ad campaigns, and automatic follow-up by text and email. In under a month, the lead campaign brought in 40 leads at $20.77 each, and 6 became qualified appointments.',
+    facts: [
+      ['Client', 'World Smiles NYC'],
+      ['Business', 'Dental practice, New York City'],
+      ['What we built', 'Website, ads, text and email follow-up'],
+      ['Timeframe', 'Under one month'],
     ],
-    statsNote: 'From the World Smiles lead campaign in Meta Ads, campaign to date as of November 29, 2026. The campaign reached 6,160 people (12,813 impressions). Qualified appointments are counted by Growth Lab Media.',
+    stats: [
+      { label: 'Leads', value: '40', note: 'from one campaign' },
+      { label: 'Cost per lead', value: '$20.77', note: '$830.91 total ad spend' },
+      { label: 'Qualified appointments', value: '6', note: 'about 1 in 7 leads' },
+      { label: 'Per qualified appointment', value: '$138', note: 'in ad spend' },
+    ],
+    statsNote: 'Source: the World Smiles lead campaign in Meta Ads, campaign to date as of November 29, 2026 (6,160 people reached, 12,813 impressions). Qualified appointments are counted by Growth Lab Media.',
     sections: [
       {
-        h2: 'What we built',
-        body: ['World Smiles has every stage of the Local Growth Engine™ in place, run by one team:'],
+        h2: 'Where they started',
+        body: ['World Smiles needed a dependable way to bring in new patients, and one place to see what their marketing was producing. The pieces had to work together: somewhere to send people, a way to reach them, and a way to follow up.'],
+      },
+      {
+        h2: 'What we did',
+        body: ['We put every stage of the Local Growth Engine™ in place, run by one team:'],
         bullets: [
           'A website for the practice.',
           'Ad campaigns on Facebook and Instagram aimed at new patients.',
           'A conversion mechanism: every enquiry is followed up automatically by text and email.',
-          'One system that keeps leads, appointments and results in one place, so the practice can see what is happening without piecing it together.',
+          'One system that keeps leads, appointments and results in one place.',
         ],
       },
       {
-        h2: 'The results so far',
+        h2: 'The results',
         body: [
-          'The lead campaign has spent $830.91 and produced 40 leads, a cost of $20.77 per lead. It reached 6,160 people.',
-          'Six of those leads became qualified appointments. That works out to about $138 in ad spend per qualified appointment, and roughly one in seven leads booking.',
+          'In under a month, the lead campaign spent $830.91 and produced 40 leads, a cost of $20.77 per lead. Six of those leads became qualified appointments, which works out to about $138 in ad spend per qualified appointment.',
+          'Beyond the ads, World Smiles is also getting organic enquiries from people who found the practice through AI assistants, and its Instagram following is growing.',
         ],
       },
       {
-        h2: 'Beyond the ads',
-        body: ['Paid ads are one source. World Smiles is also getting organic enquiries from people who found the practice through AI assistants, and its Instagram following is growing. Those come from the same foundation: a website and content that search engines and AI tools can read and recommend.'],
-      },
-      {
-        h2: 'Why the follow-up matters',
+        h2: 'Why it worked',
         body: ['A lead is only a name and a number until someone replies. Because every enquiry gets an automatic text and email with a way to book, leads are not left waiting while the front desk is busy with patients. That is the difference between 40 form fills and 6 appointments on the calendar.'],
       },
       {
         h2: 'What these numbers do and don’t show',
-        body: ['These are the campaign’s results to date: leads, cost and qualified appointments. They do not include treatment revenue, and the organic enquiries and Instagram growth are described here without figures. The campaign is still running.'],
+        body: ['These are the campaign’s results to date: leads, cost and qualified appointments. They do not include treatment revenue, and the organic enquiries and Instagram growth are described without figures. The campaign is still running.'],
       },
     ],
     faqs: [
+      { q: 'How long did this take?', a: 'Under one month from the campaign starting.' },
       { q: 'What did the ads cost per lead?', a: '$20.77. The campaign spent $830.91 and produced 40 leads.' },
       { q: 'How many leads turned into appointments?', a: 'Six qualified appointments from 40 leads, which is about $138 of ad spend per qualified appointment.' },
-      { q: 'What does “full system” mean here?', a: 'A website, ad campaigns, and automatic follow-up by text and email, with one place to track leads and appointments. One team built and runs all of it.' },
     ],
     related: ['/dental-practice-marketing', '/facebook-ads-for-local-businesses', '/crm-and-follow-up-automation', '/case-studies/aker'],
   },
   {
     path: '/case-studies/aker',
     kind: 'case',
-    nav: 'Aker: from invisible to on the radar',
-    title: 'Aker Case Study: 61 to 17,378 Instagram Views | Growth Lab Media',
+    nav: 'Aker',
+    title: 'Aker Case Study: 17,378 Views and 12,913 People in 30 Days',
     description: 'How Aker went from 61 Instagram views to 17,378 in 30 days, reaching 12,913 people, by building brand awareness with short video before running ads.',
-    h1: 'Aker: from 61 Instagram views to 17,378 in 30 days',
-    intro: 'Before we started, almost nobody was seeing Aker online. Thirty days of short video later, 12,913 people had. This is the first stage of the Local Growth Engine™: people need to know who you are before ads can work.',
-    stats: [
-      { label: 'Views', before: '61', after: '17,378' },
-      { label: 'People reached', before: '5', after: '12,913' },
-      { label: 'Views on Reels', before: '12', after: '17K' },
-      { label: 'Views from followers', before: '7', after: '6,389' },
+    h1: 'Aker: 17,378 views and 12,913 people reached in 30 days',
+    intro: 'Before we started, almost nobody was seeing Aker online: 61 views from 5 people. Thirty days of short video later, 12,913 people had seen them. This is the first stage of the Local Growth Engine™: people need to know who you are before ads can work.',
+    facts: [
+      ['Client', 'Aker'],
+      ['Focus', 'Brand awareness'],
+      ['What we did', 'Short video for Instagram'],
+      ['Timeframe', '30 days'],
     ],
-    statsNote: 'From Aker’s Instagram dashboard. Before: August 24 to September 10. After: the 30 days from October 23 to November 21.',
+    stats: [
+      { label: 'Views', value: '17,378', note: 'up from 61' },
+      { label: 'People reached', value: '12,913', note: 'up from 5' },
+      { label: 'Views on Reels', value: '17K', note: 'up from 12' },
+      { label: 'Views from followers', value: '6,389', note: 'up from 7' },
+    ],
+    statsNote: 'Source: Aker’s Instagram dashboard. Before: August 24 to September 10. After: the 30 days from October 23 to November 21.',
     sections: [
       {
-        h2: 'Where they started: invisible',
-        body: ['In late August and early September, Aker’s Instagram had 61 views in total, from 5 people. Most of that came from ordinary posts. Short video had produced 12 views. Whatever the quality of the work, almost nobody was seeing it.'],
+        h2: 'Where they started',
+        body: ['In late August and early September, Aker’s Instagram had 61 views in total, from 5 people. Short video had produced 12 of them. Whatever the quality of the work, almost nobody was seeing it.'],
       },
       {
-        h2: 'What changed',
-        body: [
-          'We started with the Attract stage: short video. Reels went from 12 views to about 17,000, and they account for nearly all of the growth. Posts and stories grew too, to 423 and 351 views.',
-          'In the 30 days to November 21, Aker’s content was seen 17,378 times by 12,913 people.',
-        ],
+        h2: 'What we did',
+        body: ['We started with the Attract stage of the Local Growth Engine™: short video, published consistently as Instagram Reels, built to introduce the business to people who had never heard of it.'],
       },
       {
-        h2: 'Why awareness comes first',
+        h2: 'The results',
+        body: ['In the 30 days to November 21, Aker’s content was seen 17,378 times by 12,913 people. Reels went from 12 views to about 17,000 and account for nearly all of the growth. Posts and stories grew too, to 423 and 351 views.'],
+      },
+      {
+        h2: 'Why it worked',
         body: ['Before you run ads, people need to know who you are. An ad from a business someone has already seen a few times gets a very different response from an ad by a stranger. Building that recognition first is what makes the later stages, ads and follow-up, cheaper and more effective.'],
       },
       {
@@ -500,11 +523,11 @@ export const PAGES: Page[] = [
       },
     ],
     faqs: [
-      { q: 'How long did this take?', a: 'The “after” numbers cover 30 days, from October 23 to November 21. The “before” numbers cover August 24 to September 10.' },
+      { q: 'How long did this take?', a: 'The results cover 30 days, from October 23 to November 21. The “before” numbers cover August 24 to September 10.' },
       { q: 'Were these results from paid ads?', a: 'This case study is about brand awareness from short video. We build awareness first because ads work better once people already recognise the business.' },
       { q: 'Does awareness turn into customers?', a: 'On its own, no. Views are the first stage. The system then uses ads, landing pages and automatic follow-up to turn that attention into booked appointments.' },
     ],
-    related: ['/video-marketing', '/lead-generation', '/local-business-marketing-guide', '/marketing-for-contractors'],
+    related: ['/video-marketing', '/lead-generation', '/case-studies/world-smiles', '/local-business-marketing-guide'],
   },
 
   // ------------------------------------------------------------------ guide

@@ -52,7 +52,7 @@ const Hero: React.FC = () => {
             <div className="inline-flex items-center space-x-2 border border-brand-silver/30 rounded-full px-4 py-1.5 bg-white/5 backdrop-blur-sm">
               <span className="w-2 h-2 rounded-full bg-brand-purple animate-ping"></span>
               <span className="text-brand-silver text-xs md:text-sm font-medium tracking-wide">
-                For contractors and dental practices in NJ & NYC
+                Local AI video marketing agency · NJ & NYC
               </span>
             </div>
 

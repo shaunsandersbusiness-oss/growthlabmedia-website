@@ -11,6 +11,7 @@ import Results from '../components/Results';
 import TeamFounder from '../components/TeamFounder';
 import FAQ from '../components/FAQ';
 import Explore from '../components/Explore';
+import AiVideo from '../components/AiVideo';
 import Footer from '../components/Footer';
 import FinalCTA from '../components/FinalCTA';
 import AnimatedBackground from '../components/AnimatedBackground';
@@ -68,6 +69,7 @@ const LandingPage: React.FC = () => {
         <Hero />
         <FadeInSection><Problem /></FadeInSection>
         <FadeInSection><SystemExplained /></FadeInSection>
+        <FadeInSection><AiVideo /></FadeInSection>
         <FadeInSection><Comparison /></FadeInSection>
         <FadeInSection><Audience /></FadeInSection>
         <FadeInSection><Explore /></FadeInSection>

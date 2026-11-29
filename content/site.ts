@@ -12,7 +12,7 @@ export const SITE = {
   base: { city: 'Staten Island', region: 'NY', country: 'US' },
   system: 'Local Growth Engine™',
   summary:
-    'Growth Lab Media is a marketing agency based in Staten Island, New York, that fills the calendar for contractors, home service companies and dental practices in North and Central New Jersey, Staten Island, Brooklyn and Manhattan. Its Local Growth Engine™ combines video production, paid ads, lead capture, follow-up automation and reporting under one team, built over a 90-day implementation.',
+    'Growth Lab Media is a local AI video marketing agency based in Staten Island, New York, that fills the calendar for contractors, home service companies and dental practices in North and Central New Jersey, Staten Island, Brooklyn and Manhattan. Its Local Growth Engine™ combines video production, paid ads, lead capture, follow-up automation and reporting under one team, built over a 90-day implementation. It films real video of each business and uses AI to edit faster, produce more versions, help clients get recommended by AI assistants, and reply to every enquiry automatically.',
   audience: 'Contractors and home service companies (general contracting, remodeling, roofing, HVAC, plumbing, electrical, landscaping) and dental practices, doing about $250K or more in annual revenue',
   // Service area: North and Central New Jersey counties, plus three New York City boroughs.
   areas: [
@@ -20,13 +20,13 @@ export const SITE = {
     'Middlesex County, NJ', 'Monmouth County, NJ', 'Somerset County, NJ', 'Hunterdon County, NJ', 'Mercer County, NJ',
     'Staten Island, NY', 'Brooklyn, NY', 'Manhattan, NY',
   ],
-  services: ['Video marketing', 'Facebook and Instagram advertising', 'Lead generation', 'CRM and follow-up automation', 'Appointment setting', 'Marketing analytics and reporting'],
+  services: ['AI video marketing', 'Video marketing', 'Facebook and Instagram advertising', 'Lead generation', 'CRM and follow-up automation', 'Appointment setting', 'Marketing analytics and reporting'],
 };
 
 export const HOME = {
-  title: 'Growth Lab Media | Marketing for Contractors & Dentists, NJ & NYC',
+  title: 'Growth Lab Media | Local AI Video Marketing Agency, NJ & NYC',
   description:
-    'Video, ads and follow-up from one team. Growth Lab Media fills the calendar for contractors and dental practices in New Jersey and New York City.',
+    'A local AI video marketing agency for contractors and dental practices in NJ and NYC. Real video of your business, ads and follow-up from one team.',
 };
 export const BOOK = {
   title: 'Book a Free Local Growth Audit | Growth Lab Media',
@@ -36,6 +36,7 @@ export const BOOK = {
 
 export const HOME_FAQS = [
   { q: 'Do you only work with contractors and dental practices?', a: "They are who we know best and who the system is built around: general contractors, remodelers, roofers, HVAC, plumbing, electrical and landscaping companies, and dental practices. If you run another kind of local service business in our area, book an audit and we'll tell you honestly whether we're the right fit." },
+  { q: 'What does “AI video marketing” mean?', a: 'We film real video of you and your business. AI then helps us edit faster and turn one shoot into many short videos and ad versions, helps your business get recommended when people ask AI assistants who to call, and replies to every enquiry automatically by text and email. You do not have to learn or manage any of it.' },
   { q: 'How soon will I see leads?', a: 'Plan on 90 days for the full system. Month 1 is strategy, filming and build. Month 2 the ads go live and we gather data. Month 3 we tune what is working and scale it. One client had 15 qualified prospects within two weeks, but we would rather you plan on the full 90 days.' },
   { q: 'How is this different from hiring an agency, an ads person or a lead service?', a: "Most of those do one piece: the video, or the ads, or the software. We do all of it as one team, so the video matches the ad, the ad matches the page, and every enquiry gets a reply. The leads come from your own ads and go to you alone." },
   { q: 'Do I have to create content or be on camera?', a: 'We handle the scripting, filming and editing. We need you and your team for a shoot day at your business, and we make it easy even if you have never been on camera.' },

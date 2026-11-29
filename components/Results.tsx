@@ -61,12 +61,18 @@ const Results: React.FC = () => {
           ))}
         </div>
 
-        {/* Case studies */}
-        <div className="max-w-5xl mx-auto mt-8 grid gap-4">
+        {/* Case studies: same card for each */}
+        <div className="max-w-5xl mx-auto mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
           {PAGES.filter(p => p.kind === 'case').map(p => (
-            <Link key={p.path} to={p.path} className="group flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-brand-purple/30 bg-brand-purple/5 hover:bg-brand-purple/10 px-6 py-5 transition-colors">
-              <span><span className="block text-xs uppercase tracking-wider font-bold text-brand-purple mb-1">Case study</span><span className="font-bold text-brand-black text-lg">{p.h1}</span></span>
-              <span className="text-brand-purple font-semibold whitespace-nowrap">Read it →</span>
+            <Link key={p.path} to={p.path} className="group flex flex-col rounded-3xl border border-brand-purple/30 bg-brand-purple/5 hover:bg-brand-purple/10 p-8 transition-colors">
+              <span className="text-xs uppercase tracking-wider font-bold text-brand-purple mb-2">Case study · {p.nav}</span>
+              <span className="font-bold text-brand-black text-xl leading-snug mb-5">{p.h1.split(': ')[1]}</span>
+              <span className="grid grid-cols-2 gap-4 mb-6">
+                {(p.stats || []).slice(0, 2).map(s => (
+                  <span key={s.label}><span className="block text-3xl font-bold text-brand-purple leading-none">{s.value}</span><span className="block text-sm text-gray-600 mt-1">{s.label}</span></span>
+                ))}
+              </span>
+              <span className="mt-auto text-brand-purple font-semibold">Read the case study <span className="inline-block group-hover:translate-x-1 transition-transform">→</span></span>
             </Link>
           ))}
         </div>

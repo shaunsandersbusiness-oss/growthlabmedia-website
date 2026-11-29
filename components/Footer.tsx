@@ -41,7 +41,7 @@ const Footer: React.FC = () => {
                   <li key={p.path}><Link to={p.path} className="text-brand-silver hover:text-white transition-colors">{p.nav}</Link></li>
                 ))}
                 {kind === 'guide' && PAGES.filter(p => p.kind === 'case').map(p => (
-                  <li key={p.path}><Link to={p.path} className="text-brand-silver hover:text-white transition-colors">Case study: {p.nav.split(':')[0]}</Link></li>
+                  <li key={p.path}><Link to={p.path} className="text-brand-silver hover:text-white transition-colors">Case study: {p.nav}</Link></li>
                 ))}
                 {kind === 'guide' && <li><Link to="/book" className="text-brand-silver hover:text-white transition-colors">Free Local Growth Audit</Link></li>}
               </ul>
@@ -51,7 +51,7 @@ const Footer: React.FC = () => {
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
           <div className="mb-4 md:mb-0 text-center md:text-left">
-            <p>Based in Staten Island, NY. Serving North and Central New Jersey, Staten Island, Brooklyn and Manhattan.</p>
+            <p>A local AI video marketing agency based in Staten Island, NY. Serving North and Central New Jersey, Staten Island, Brooklyn and Manhattan.</p>
             <p className="mt-1">© {new Date().getFullYear()} Growth Lab Media. All rights reserved.</p>
           </div>
           <div className="flex space-x-4">
