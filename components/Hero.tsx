@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight, CheckCircle2, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import HeroCalendar from './HeroCalendar';
+import RotatingWord from './RotatingWord';
 
 const Hero: React.FC = () => {
   const locations = [
@@ -58,7 +59,7 @@ const Hero: React.FC = () => {
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight text-white">
-              <span className="block">Booked estimates.</span><span className="block">New patients.</span><span className="text-brand-purple block">Every month.</span>
+              <span className="block">Booked estimates.</span><span className="block">New <RotatingWord words={['clients.', 'patients.', 'customers.']} /></span><span className="text-brand-purple block">Every month.</span>
             </h1>
 
             <p className="text-xl md:text-2xl text-brand-silver font-light leading-relaxed max-w-2xl">
