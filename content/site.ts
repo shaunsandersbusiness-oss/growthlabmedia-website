@@ -6,6 +6,8 @@ export const SITE = {
   legalName: 'Growth Lab Media',
   tagline: 'From invisible to inevitable.',
   email: 'hello@growthlabmedia.com',
+  phone: '(917) 683-8034', // as shown on the Google and Bing business listings; keep all three identical
+  phoneHref: 'tel:+19176838034',
   founder: 'Shaun Sanders',
   founderLinkedIn: 'https://www.linkedin.com/in/shaunsanders/',
   instagram: 'https://www.instagram.com/_shaunsanders/',

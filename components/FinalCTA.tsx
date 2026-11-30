@@ -23,7 +23,7 @@ const FinalCTA: React.FC = () => {
               <Phone className="w-6 h-6 text-white" />
             </div>
             <h3 className="text-xl font-bold mb-2">Quick Question?</h3>
-            <p className="text-sm text-gray-300 mb-6">Not ready for a call? Email us and we'll answer it straight.</p>
+            <p className="text-sm text-gray-300 mb-6">Not ready for a call? Email us, or call or text (917) 683-8034, and we'll answer it straight.</p>
             <span className="text-brand-purpleLight font-bold text-sm">Send a Message &rarr;</span>
           </a>
 

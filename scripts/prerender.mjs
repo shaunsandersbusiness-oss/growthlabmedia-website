@@ -59,7 +59,7 @@ write('llms.txt', `# ${SITE.name}
 
 - Based in: ${SITE.base.city}, ${SITE.base.region}
 - Founder: ${SITE.founder}
-- Contact: ${SITE.email}
+- Contact: ${SITE.phone}, ${SITE.email}
 - Who it works with: ${SITE.audience}
 - Service area: ${SITE.areas.join('; ')}
 - How it works: the ${SITE.system} has four parts run by one team: Brand Foundation (AI-assisted research, plan, strategy, scripts and content), Attention Engine (ads and SEO), Conversion Mechanism (automated follow-up by text and email), Growth Loop (amplify what works, remove what does not, test new things based on data and feedback). Implementation takes about 90 days. The agency takes on five new businesses per quarter.

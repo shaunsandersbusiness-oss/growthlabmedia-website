@@ -1,12 +1,13 @@
 import { Instagram, Linkedin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { PAGES } from '../content/pages';
+import { SITE } from '../content/site';
 
 const GROUPS: [string, string][] = [['service', 'Services'], ['industry', 'Who we help'], ['area', 'Areas we serve'], ['guide', 'Guides']];
 
 const Footer: React.FC = () => {
   return (
-    <footer className="bg-brand-black border-t border-white/10 py-12">
+    <footer className="bg-brand-black border-t border-white/10 pt-12 pb-28 md:pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-center mb-8">
           <div className="mb-4 md:mb-0 text-center md:text-left">
@@ -55,6 +56,7 @@ const Footer: React.FC = () => {
             <p className="mt-1">© {new Date().getFullYear()} Growth Lab Media. All rights reserved.</p>
           </div>
           <div className="flex space-x-4">
+            <a href={SITE.phoneHref} className="hover:text-white transition-colors">{SITE.phone}</a>
             <a href="mailto:hello@growthlabmedia.com" className="hover:text-white transition-colors">hello@growthlabmedia.com</a>
             <div className="flex space-x-3 border-l border-white/10 pl-4 ml-4">
               <a href="https://www.instagram.com/_shaunsanders/" target="_blank" rel="noreferrer" className="hover:text-brand-purple transition-colors">

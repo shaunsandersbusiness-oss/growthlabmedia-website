@@ -12,6 +12,7 @@ const business = {
   name: SITE.name,
   url: SITE.url + '/',
   email: SITE.email,
+  telephone: '+1-917-683-8034',
   logo: SITE.url + '/logo.png',
   image: SITE.url + '/og-image.jpg',
   slogan: SITE.tagline,
