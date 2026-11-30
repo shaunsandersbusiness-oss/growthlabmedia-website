@@ -2,10 +2,15 @@ import { Instagram, Linkedin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { PAGES } from '../content/pages';
 import { SITE } from '../content/site';
+import { LEGAL } from '../content/legal';
+import { usePrefs, setPaused } from '../lib/prefs';
 
+// Short names for the row of policy links.
+const SHORT: Record<string, string> = { '/privacy': 'Privacy', '/terms': 'Terms', '/cookies': 'Cookies', '/privacy-choices': 'Your Privacy Choices', '/refunds': 'Refunds', '/dpa': 'DPA' };
 const GROUPS: [string, string][] = [['service', 'Services'], ['industry', 'Who we help'], ['area', 'Areas we serve'], ['guide', 'Guides']];
 
 const Footer: React.FC = () => {
+  const { paused } = usePrefs();
   return (
     <footer className="bg-brand-black border-t border-white/10 pt-12 pb-28 md:pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -49,6 +54,13 @@ const Footer: React.FC = () => {
             </div>
           ))}
         </nav>
+
+        <nav aria-label="Policies" className="border-t border-white/10 pt-6 mb-6 flex flex-wrap justify-center md:justify-start gap-x-5 gap-y-2 text-xs text-brand-silver">
+          {LEGAL.map(l => <Link key={l.path} to={l.path} className="hover:text-white transition-colors">{SHORT[l.path] || l.nav}</Link>)}
+          <Link to="/cookies#settings" className="hover:text-white transition-colors">Cookie settings</Link>
+          <button type="button" aria-pressed={paused} onClick={() => setPaused(!paused)} className="hover:text-white transition-colors underline-offset-2 hover:underline">{paused ? 'Play animations' : 'Pause animations'}</button>
+        </nav>
+        <p className="text-[11px] leading-relaxed text-gray-500 mb-6 max-w-4xl">Results shown on this site are examples from specific clients and are not a guarantee. Your results will depend on your market, offer, budget and other factors. See our <Link to="/terms" className="underline hover:text-white">Terms</Link>.</p>
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
           <div className="mb-4 md:mb-0 text-center md:text-left">

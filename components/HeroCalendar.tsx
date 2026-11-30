@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { CalendarCheck, Check, MessageSquareReply, Bell } from 'lucide-react';
+import { usePrefs } from '../lib/prefs';
 
 // The hero picture: a week's calendar filling up. Each enquiry arrives, gets an automatic reply, and becomes a booked
 // appointment. It is an illustration of how the system works, labelled "Example", not a client's real calendar.
@@ -20,12 +21,13 @@ const STATUS = [
 
 const HeroCalendar: React.FC = () => {
   const [tick, setTick] = useState(0);
+  const { paused } = usePrefs();
   useEffect(() => {
-    // People who ask their device for less motion see the finished week, not the animation.
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setTick(LAST); return; }
+    // People who pause animations, or ask their device for less motion, see the finished week instead.
+    if (paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setTick(LAST); return; }
     const t = setInterval(() => setTick(n => (n >= LAST ? 0 : n + 1)), 620);
     return () => clearInterval(t);
-  }, []);
+  }, [paused]);
   const rows = WEEK.map((r, i) => ({ ...r, stage: Math.min(2, tick - i * 2) })).filter(r => r.stage >= 0);
   const booked = rows.filter(r => r.stage === 2).length;
 

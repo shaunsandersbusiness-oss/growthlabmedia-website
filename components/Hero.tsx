@@ -19,7 +19,6 @@ const Hero: React.FC = () => {
   return (
     <section className="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden bg-hero-gradient">
       {/* Background Elements */}
-      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
       <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-brand-purple rounded-full blur-[120px] opacity-20 animate-pulse"></div>
 
       {/* Inline styles for carousel animation */}

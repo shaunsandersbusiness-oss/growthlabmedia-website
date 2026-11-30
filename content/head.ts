@@ -1,5 +1,6 @@
 import { SITE, HOME, BOOK, HOME_FAQS } from './site';
 import { PAGES } from './pages';
+import { LEGAL } from './legal';
 
 // What goes in the <head> for a given address: title, description, canonical address, and the structured data
 // (schema.org JSON-LD) that tells search engines and AI assistants who the business is and what the page answers.
@@ -30,9 +31,10 @@ export function headFor(pathname: string) {
   const path = pathname.replace(/\/+$/, '') || '/';
   const page = PAGES.find(p => p.path === path);
   const book = path === '/book' || path === '/growth-audit';
-  const known = path === '/' || book || !!page;
-  const title = page ? page.title : book ? BOOK.title : path === '/' ? HOME.title : 'Page not found | Growth Lab Media';
-  const description = page ? page.description : book ? BOOK.description : HOME.description;
+  const legal = LEGAL.find(p => p.path === path);
+  const known = path === '/' || book || !!page || !!legal;
+  const title = legal ? legal.title : page ? page.title : book ? BOOK.title : path === '/' ? HOME.title : 'Page not found | Growth Lab Media';
+  const description = legal ? legal.description : page ? page.description : book ? BOOK.description : HOME.description;
   const canonical = abs(book ? '/book' : known ? path : '/'); // /growth-audit is the same page as /book
   const graph: object[] = [business, { '@type': 'WebSite', '@id': SITE.url + '/#website', url: SITE.url + '/', name: SITE.name, publisher: { '@id': ORG_ID } }];
   if (path === '/') graph.push(faqLd(HOME_FAQS));

@@ -5,7 +5,6 @@ const AnimatedBackground: React.FC = () => {
   return (
     <div className="fixed inset-0 z-0 overflow-hidden pointer-events-none">
       {/* Noise Overlay */}
-      <div className="absolute inset-0 opacity-[0.03] mix-blend-overlay" style={{ backgroundImage: 'url("https://grainy-gradients.vercel.app/noise.svg")' }}></div>
       
       {/* Orb 1 - Top Left */}
       <motion.div

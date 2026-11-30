@@ -2,9 +2,16 @@ import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, ShieldCheck, Clock, MapPin } from 'lucide-react';
 import AnimatedBackground from '../components/AnimatedBackground';
+import { usePrefs, setEmbeds } from '../lib/prefs';
+import { SITE } from '../content/site';
 
 const BookingPage: React.FC = () => {
+  // The booking calendar comes from a third party. It loads unless the visitor has turned it off, or their browser
+  // sent a Global Privacy Control signal and they have not chosen to load it.
+  const prefs = usePrefs();
+  const show = prefs.ready && prefs.embeds;
   useEffect(() => {
+    if (!show) return;
     const script = document.createElement('script');
     script.src = "https://link.msgsndr.com/js/form_embed.js";
     script.type = "text/javascript";
@@ -14,7 +21,7 @@ const BookingPage: React.FC = () => {
     return () => {
       document.body.removeChild(script);
     };
-  }, []);
+  }, [show]);
 
   return (
     <div className="min-h-screen bg-brand-black text-white font-sans relative overflow-hidden flex flex-col">
@@ -156,13 +163,21 @@ const BookingPage: React.FC = () => {
             </div>
 
             <div className="flex-grow min-h-[550px] md:min-h-[600px] bg-brand-black/50 md:rounded-xl border-y md:border border-white/5 relative">
-              <iframe 
+              {show ? (
+                <iframe 
                 src="https://api.leadconnectorhq.com/widget/booking/EAfGOO8Z50aCisioAAaY" 
                 style={{ width: '100%', border: 'none', overflow: 'hidden', height: '100%', minHeight: '550px' }} 
                 scrolling="no" 
                 id="EAfGOO8Z50aCisioAAaY_1771877978138"
                 title="Booking Calendar"
               ></iframe>
+              ) : prefs.ready ? (
+                <div className="h-full min-h-[550px] flex flex-col items-center justify-center text-center p-8 gap-4">
+                  <p className="text-gray-300 max-w-sm">The booking calendar is provided by a third party and is turned off in your privacy settings.</p>
+                  <button type="button" onClick={() => setEmbeds(true)} className="bg-brand-purple hover:bg-brand-purpleLight text-white px-6 py-3 rounded-lg font-bold">Load the booking calendar</button>
+                  <p className="text-sm text-brand-silver">Or book directly: <a className="underline hover:text-white" href={SITE.phoneHref}>{SITE.phone}</a> · <a className="underline hover:text-white" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+                </div>
+              ) : null}
             </div>
           </div>
 
@@ -171,6 +186,7 @@ const BookingPage: React.FC = () => {
 
       {/* Footer Urgency */}
       <footer className="relative z-20 py-4 md:py-6 text-center px-4">
+        <p className="text-[11px] leading-relaxed text-gray-400 max-w-3xl mx-auto mb-3">By booking, you agree to our <Link to="/terms" className="underline hover:text-white">Terms</Link> and <Link to="/privacy" className="underline hover:text-white">Privacy Policy</Link>. If you provide a mobile number and agree to receive texts, Growth Lab Media may text you about your appointment and enquiry. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of purchase.</p>
         <p className="text-[10px] md:text-sm text-brand-silver">
           We take on <span className="text-brand-purple font-bold">5 new businesses per quarter</span> · 90-day implementation
         </p>

@@ -7,4 +7,6 @@ body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
 
 a:focus-visible, button:focus-visible { outline: 2px solid #8b5cf6; outline-offset: 3px; border-radius: 6px; }
 html { scroll-padding-top: 80px; } /* so "The System", "Results" etc. don't land under the fixed menu bar */
+/* The visitor chose "Pause animations" (footer, Accessibility page). */
+[data-motion='off'] *, [data-motion='off'] *::before, [data-motion='off'] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
