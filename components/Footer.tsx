@@ -1,6 +1,7 @@
 import { Instagram, Linkedin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { PAGES } from '../content/pages';
+import { LEGAL } from '../content/legal';
 import { SITE } from '../content/site';
 
 const GROUPS: [string, string][] = [['service', 'Services'], ['industry', 'Who we help'], ['area', 'Areas we serve'], ['guide', 'Guides']];
@@ -53,7 +54,10 @@ const Footer: React.FC = () => {
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
           <div className="mb-4 md:mb-0 text-center md:text-left">
             <p>A local AI video marketing agency based in Staten Island, NY. Serving North and Central New Jersey, Staten Island, Brooklyn and Manhattan.</p>
-            <p className="mt-1">© {new Date().getFullYear()} Growth Lab Media. All rights reserved.</p>
+            <p className="mt-1">© {new Date().getFullYear()} {SITE.legalName}. All rights reserved.</p>
+            <p className="mt-2 space-x-4">
+              {LEGAL.map(l => <Link key={l.path} to={l.path} className="text-brand-silver underline hover:text-white transition-colors">{l.nav}</Link>)}
+            </p>
           </div>
           <div className="flex space-x-4">
             <a href={SITE.phoneHref} className="hover:text-white transition-colors">{SITE.phone}</a>

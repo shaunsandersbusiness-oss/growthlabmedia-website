@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, ShieldCheck, Clock, MapPin } from 'lucide-react';
+import { LEGAL } from '../content/legal';
 import AnimatedBackground from '../components/AnimatedBackground';
 
 const BookingPage: React.FC = () => {
@@ -173,6 +174,9 @@ const BookingPage: React.FC = () => {
       <footer className="relative z-20 py-4 md:py-6 text-center px-4">
         <p className="text-[10px] md:text-sm text-brand-silver">
           We take on <span className="text-brand-purple font-bold">5 new businesses per quarter</span> · 90-day implementation
+        </p>
+        <p className="mt-2 text-xs text-brand-silver space-x-4">
+          {LEGAL.map(l => <Link key={l.path} to={l.path} className="underline hover:text-white transition-colors">{l.nav}</Link>)}
         </p>
       </footer>
     </div>

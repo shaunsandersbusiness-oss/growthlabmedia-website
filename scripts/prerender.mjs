@@ -7,10 +7,12 @@ import { pathToFileURL } from 'url';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const dist = path.join(root, 'dist');
-const { render, PAGES, SITE, HOME_FAQS, headFor } = await import(pathToFileURL(path.join(root, 'dist-ssr', 'entry-server.js')).href);
+const { render, PAGES, SITE, HOME_FAQS, LEGAL, CHAT, showsChat, headFor } = await import(pathToFileURL(path.join(root, 'dist-ssr', 'entry-server.js')).href);
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const today = new Date().toISOString().slice(0, 10);
+
+const chat = `<script src="${CHAT.src}" data-resources-url="${CHAT.resourcesUrl}" data-widget-id="${CHAT.widgetId}" defer></script>`;
 
 function page(route, { noindex = false } = {}) {
   const h = headFor(route);
@@ -36,11 +38,11 @@ function page(route, { noindex = false } = {}) {
     `<meta name="geo.placename" content="${esc(SITE.base.city)}" />`,
     `<script type="application/ld+json">${JSON.stringify(h.jsonLd).replace(/</g, '\\u003c')}</script>`,
   ].join('\n    ');
-  return template.replace('<!--seo-head-->', head).replace('<!--app-html-->', render(route));
+  return template.replace('<!--seo-head-->', head).replace('<!--app-html-->', render(route)).replace('<!--chat-widget-->', showsChat(route) ? chat : '');
 }
 function write(file, text) { const f = path.join(dist, file); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, text); }
 
-const routes = ['/', '/book', ...PAGES.map(p => p.path)];
+const routes = ['/', '/book', ...PAGES.map(p => p.path), ...LEGAL.map(l => l.path)];
 for (const r of routes) write(r === '/' ? 'index.html' : r.slice(1) + '.html', page(r));
 write('growth-audit.html', page('/growth-audit')); // same page as /book; its canonical points there
 write('404.html', page('/page-not-found', { noindex: true }));

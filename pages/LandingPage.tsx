@@ -39,12 +39,13 @@ const StickyCTA = () => {
     });
   }, [scrollY]);
 
+  // The space on the right is for the chat bubble, so it doesn't cover "Book Now".
   return (
     <motion.div
       initial={{ y: 100 }}
       animate={{ y: isVisible ? 0 : 100 }}
       transition={{ duration: 0.3 }}
-      className="fixed bottom-0 left-0 right-0 bg-brand-black/90 backdrop-blur-md border-t border-white/10 p-4 z-50 md:hidden flex justify-between items-center"
+      className="fixed bottom-0 left-0 right-0 bg-brand-black/90 backdrop-blur-md border-t border-white/10 p-4 pr-[90px] z-50 md:hidden flex justify-between items-center"
     >
       <div className="text-xs text-white">
         <div className="font-bold">Free Growth Audit</div>

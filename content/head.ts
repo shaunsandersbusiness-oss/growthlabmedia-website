@@ -1,5 +1,6 @@
 import { SITE, HOME, BOOK, HOME_FAQS } from './site';
 import { PAGES } from './pages';
+import { LEGAL } from './legal';
 
 // What goes in the <head> for a given address: title, description, canonical address, and the structured data
 // (schema.org JSON-LD) that tells search engines and AI assistants who the business is and what the page answers.
@@ -10,6 +11,7 @@ const business = {
   '@type': 'ProfessionalService',
   '@id': ORG_ID,
   name: SITE.name,
+  legalName: SITE.legalName,
   url: SITE.url + '/',
   email: SITE.email,
   telephone: '+1-917-683-8034',
@@ -29,10 +31,11 @@ const faqLd = (faqs: { q: string; a: string }[]) => ({ '@type': 'FAQPage', mainE
 export function headFor(pathname: string) {
   const path = pathname.replace(/\/+$/, '') || '/';
   const page = PAGES.find(p => p.path === path);
+  const legal = LEGAL.find(l => l.path === path);
   const book = path === '/book' || path === '/growth-audit';
-  const known = path === '/' || book || !!page;
-  const title = page ? page.title : book ? BOOK.title : path === '/' ? HOME.title : 'Page not found | Growth Lab Media';
-  const description = page ? page.description : book ? BOOK.description : HOME.description;
+  const known = path === '/' || book || !!page || !!legal;
+  const title = page ? page.title : legal ? legal.title : book ? BOOK.title : path === '/' ? HOME.title : 'Page not found | Growth Lab Media';
+  const description = page ? page.description : legal ? legal.description : book ? BOOK.description : HOME.description;
   const canonical = abs(book ? '/book' : known ? path : '/'); // /growth-audit is the same page as /book
   const graph: object[] = [business, { '@type': 'WebSite', '@id': SITE.url + '/#website', url: SITE.url + '/', name: SITE.name, publisher: { '@id': ORG_ID } }];
   if (path === '/') graph.push(faqLd(HOME_FAQS));

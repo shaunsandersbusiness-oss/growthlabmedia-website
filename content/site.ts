@@ -3,7 +3,7 @@
 export const SITE = {
   url: 'https://www.growthlabmedia.com',
   name: 'Growth Lab Media',
-  legalName: 'Growth Lab Media',
+  legalName: 'Growth Lab Media LLC', // must match the business texting (A2P) registration in HighLevel
   tagline: 'From invisible to inevitable.',
   email: 'hello@growthlabmedia.com',
   phone: '(917) 683-8034', // as shown on the Google and Bing business listings; keep all three identical
