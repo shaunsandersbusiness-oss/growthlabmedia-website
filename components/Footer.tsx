@@ -60,10 +60,10 @@ const Footer: React.FC = () => {
               {LEGAL.map(l => <Link key={l.path} to={l.path} className="text-brand-silver underline hover:text-white transition-colors">{l.nav}</Link>)}
             </p>
           </div>
-          <div className="flex space-x-4 whitespace-nowrap md:shrink-0 md:ml-8">
+          <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-4 whitespace-nowrap md:shrink-0 md:ml-8">
             <a href={SITE.phoneHref} className="hover:text-white transition-colors">{SITE.phone}</a>
-            <a href="mailto:hello@growthlabmedia.com" className="hover:text-white transition-colors">hello@growthlabmedia.com</a>
-            <div className="flex space-x-3 border-l border-white/10 pl-4 ml-4">
+            <a href="mailto:shaun.sanders@growthlabmedia.com" className="hover:text-white transition-colors">shaun.sanders@growthlabmedia.com</a>
+            <div className="flex space-x-3 border-white/10 sm:border-l sm:pl-4">
               <a href="https://www.instagram.com/_shaunsanders/" target="_blank" rel="noreferrer" className="hover:text-brand-purple transition-colors">
                 <Instagram size={16} aria-label="Instagram" />
               </a>

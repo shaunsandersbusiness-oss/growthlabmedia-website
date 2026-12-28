@@ -16,7 +16,7 @@ const FinalCTA: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
           {/* Option 1: Quick Question */}
           <a 
-            href="mailto:hello@growthlabmedia.com"
+            href="mailto:shaun.sanders@growthlabmedia.com"
             className="bg-white/10 hover:bg-white/20 backdrop-blur-sm p-8 rounded-2xl border border-white/10 transition-all group"
           >
             <div className="w-12 h-12 bg-gradient-to-tr from-blue-500 to-cyan-500 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">

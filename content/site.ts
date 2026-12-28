@@ -5,7 +5,7 @@ export const SITE = {
   name: 'Growth Lab Media',
   legalName: 'Growth Lab Media LLC', // must match the business texting (A2P) registration in HighLevel
   tagline: 'From invisible to inevitable.',
-  email: 'hello@growthlabmedia.com',
+  email: 'shaun.sanders@growthlabmedia.com',
   phone: '(917) 683-8034', // as shown on the Google and Bing business listings; keep all three identical
   phoneHref: 'tel:+19176838034',
   founder: 'Shaun Sanders',
