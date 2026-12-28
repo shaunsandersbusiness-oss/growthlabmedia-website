@@ -7,7 +7,7 @@ import { SITE } from './site';
 //  - If the site starts using ads pixels or analytics, or the texting program changes, update these pages to match.
 export type LegalPage = { path: string; nav: string; title: string; description: string; h1: string; updated: string; intro: string; sections: { h2: string; body: string[]; bullets?: string[] }[] };
 
-const contact = `${SITE.legalName}, ${SITE.base.city}, ${SITE.base.region}. Email: ${SITE.email}. Phone: ${SITE.phone}.`;
+const contact = `${SITE.legalName}, ${SITE.mailingAddress}. Email: ${SITE.email}. Phone: ${SITE.phone}.`;
 
 export const LEGAL: LegalPage[] = [
   {

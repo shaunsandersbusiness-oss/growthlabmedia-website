@@ -55,6 +55,7 @@ const Footer: React.FC = () => {
           <div className="mb-4 md:mb-0 text-center md:text-left">
             <p>A local AI video marketing agency based in Staten Island, NY. Serving North and Central New Jersey, Staten Island, Brooklyn and Manhattan.</p>
             <p className="mt-1">© {new Date().getFullYear()} {SITE.legalName}. All rights reserved.</p>
+            <p className="mt-1">{SITE.mailingAddress}</p>
             <p className="mt-2 space-x-4">
               {LEGAL.map(l => <Link key={l.path} to={l.path} className="text-brand-silver underline hover:text-white transition-colors">{l.nav}</Link>)}
             </p>

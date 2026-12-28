@@ -11,6 +11,7 @@ export const SITE = {
   founder: 'Shaun Sanders',
   founderLinkedIn: 'https://www.linkedin.com/in/shaunsanders/',
   instagram: 'https://www.instagram.com/_shaunsanders/',
+  mailingAddress: '59 Mimosa Ln, Staten Island, NY 10312', // must match the business texting (A2P) registration; shown in the footer and policies
   base: { city: 'Staten Island', region: 'NY', country: 'US' },
   system: 'Local Growth Engine™',
   summary:
