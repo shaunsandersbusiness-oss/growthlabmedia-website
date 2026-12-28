@@ -34,10 +34,10 @@ const Problem: React.FC = () => {
             <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-sm mb-6 mx-auto group-hover:scale-110 transition-transform">
               <PhoneMissed className="w-8 h-8 text-gray-400 group-hover:text-red-500 transition-colors" />
             </div>
-            <h3 className="text-xl font-bold mb-4 text-center">Paying for Leads That Go Nowhere</h3>
+            <h3 className="text-xl font-bold mb-4 text-center">Ad Spend That Goes Nowhere</h3>
             <ul className="space-y-3 text-gray-600 text-sm mb-6">
-              <li className="flex items-start"><span className="text-red-500 mr-2">✗</span> Leads that are shared, cold, or just shopping on price</li>
-              <li className="flex items-start"><span className="text-red-500 mr-2">✗</span> Enquiries come in and nobody replies in time</li>
+              <li className="flex items-start"><span className="text-red-500 mr-2">✗</span> Enquiries that are cold, or just shopping on price</li>
+              <li className="flex items-start"><span className="text-red-500 mr-2">✗</span> Good ones come in and nobody replies in time</li>
               <li className="flex items-start"><span className="text-red-500 mr-2">✗</span> You can't tell what the money actually brought in</li>
             </ul>
             <p className="text-center text-xs text-gray-400 italic">Money going out, hard to say what came back</p>

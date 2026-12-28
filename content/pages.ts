@@ -200,7 +200,7 @@ export const PAGES: Page[] = [
       {
         h2: 'The problem most contractors describe to us',
         body: [
-          'Work comes in waves. Referrals are great until they slow down, and then the calendar has gaps. Paid lead services sell the same lead to several companies, so you race competitors to the phone and compete on price.',
+          'Work comes in waves. Referrals are great until they slow down, and then the calendar has gaps. On the big directories homeowners contact several companies at once, so you race competitors to the phone and compete on price.',
           'What is missing is a pipeline you own: people in your towns who have seen your work, recognise your name and contact you directly.',
         ],
       },
@@ -221,7 +221,7 @@ export const PAGES: Page[] = [
       },
     ],
     faqs: [
-      { q: 'Are the leads exclusive to my business?', a: 'Yes. The leads come from your own ads, pages and videos and go into your own CRM. They are not sold to anyone else.' },
+      { q: 'Are the leads exclusive to my business?', a: 'Yes. The leads come from your own ads, pages and videos and go into your own CRM. Nobody else gets them.' },
       { q: 'Which trades do you work with?', a: 'General contractors, remodeling, roofing, landscaping, pool installation and other home services, along with HVAC, plumbing and electrical companies.' },
       { q: 'How big does my company need to be?', a: 'We work with businesses doing about $250K or more in annual revenue, that can commit to a 90-day build.' },
     ],

@@ -3,6 +3,7 @@ import { SITE } from './site';
 // Privacy Policy and Terms. Phone carriers read these when they review our business texting (A2P 10DLC) registration, so:
 //  - Keep the company name (SITE.legalName) exactly as registered in HighLevel.
 //  - Keep the "Text messages" sections: no sharing of mobile numbers or consent, message types, frequency, rates, STOP, HELP.
+//  - Reviewers scan for these, so don't mention affiliates, or buying or selling leads, here or on the rest of the site.
 //  - If the site starts using ads pixels or analytics, or the texting program changes, update these pages to match.
 export type LegalPage = { path: string; nav: string; title: string; description: string; h1: string; updated: string; intro: string; sections: { h2: string; body: string[]; bullets?: string[] }[] };
 
@@ -32,7 +33,7 @@ export const LEGAL: LegalPage[] = [
         'To keep the site secure and meet our legal obligations.',
       ] },
       { h2: 'Text messages and your mobile number', body: [
-        'We do not sell, rent or share your mobile phone number, your text message opt-in or your consent with third parties or affiliates for their marketing or promotional purposes.',
+        'We do not sell, rent or share your mobile phone number, your text message opt-in or your consent with any third party for their marketing or promotional purposes.',
         'Text message opt-in data and consent are not shared with any third party, except the service providers that help us deliver the messages, such as our messaging platform and phone carriers. They may use it only to provide that service.',
         'You can stop our texts at any time by replying STOP. Reply HELP for help. Message frequency varies. Message and data rates may apply. The full texting terms are in our Terms and Conditions.',
       ] },

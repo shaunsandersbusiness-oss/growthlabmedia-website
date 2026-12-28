@@ -50,7 +50,7 @@ const TeamFounder: React.FC = () => {
             <h2 className="text-3xl md:text-4xl font-bold">Built by Someone Who Understands <span className="text-brand-purple">Complete Systems</span></h2>
             
             <p className="text-gray-300 leading-relaxed">
-              Most owners I meet are in one of three places: running on referrals and hoping, paying for leads that go nowhere, or juggling vendors and still not seeing results.
+              Most owners I meet are in one of three places: running on referrals and hoping, spending on ads that go nowhere, or juggling vendors and still not seeing results.
             </p>
 
             <p className="text-gray-300 leading-relaxed">
