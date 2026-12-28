@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 
 // One word in a headline that changes every couple of seconds ("New clients." → "New patients." → "New customers.").
+// Two of these with the same number of words change together, so their words pair up line by line.
 // The first word is what is in the page's HTML, so it is what search engines and screen readers get.
 // People whose device asks for less motion just see the first word.
 const RotatingWord: React.FC<{ words: string[]; every?: number }> = ({ words, every = 2400 }) => {

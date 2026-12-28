@@ -58,8 +58,9 @@ const Hero: React.FC = () => {
               </span>
             </div>
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight text-white">
-              <span className="block">Booked estimates.</span><span className="block">New <RotatingWord words={['clients.', 'patients.', 'customers.']} /></span><span className="text-brand-purple block">Every month.</span>
+            {/* Sized to the column so the longest rotating line, "Booked appointments.", stays on one line and the page doesn't jump. */}
+            <h1 className="text-[length:min(2.25rem,calc((100vw_-_2rem)/10.7))] sm:text-5xl lg:text-[length:min(3.75rem,calc((min(100vw,80rem)_-_6rem)/21.4))] font-bold leading-[1.1] tracking-tight text-white">
+              <span className="block">Booked <RotatingWord words={['estimates.', 'appointments.', 'jobs.']} /></span><span className="block">New <RotatingWord words={['clients.', 'patients.', 'customers.']} /></span><span className="text-brand-purple block">Every month.</span>
             </h1>
 
             <p className="text-xl md:text-2xl text-brand-silver font-light leading-relaxed max-w-2xl">
